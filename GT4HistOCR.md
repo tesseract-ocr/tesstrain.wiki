@@ -8,6 +8,27 @@ Springmann, Uwe, Reul, Christian, Dipper, Stefanie, & Baiter, Johannes. (2018). 
 
 ## Preparing the data for training
 
+    # Clone ocrd-train.
+    git clone https://github.com/OCR-D/ocrd-train.git
+    cd ocrd-train
+
+    # Get the GT4HistOCR data.
+    mkdir data/GT4HistOCR
+    cd data/GT4HistOCR
+    wget https://zenodo.org/record/1344132/files/GT4HistOCR.tar
+    tar xf GT4HistOCR.tar
+    
+    # Link all ground truth texts into one directory.
+    cd ../ground-truth
+    for t in $(find ../GT4HistOCR -name "*.txt"); do ln -sf $t $(echo $t|perl -pe s:.*GT4HistOCR/[^/]*/::|perl -pe s:/:_:); done
+    
+    # Convert png images to tiff images into one directory.
+    for i in $(find ../GT4HistOCR -name "*.bin.png"); do echo convert $i $(echo $i|perl -pe s:.*GT4HistOCR/[^/]*/::|perl -pe s:/:_:|perl -pe s:bin.png:tif:); done|sh -x
+    for i in $(find ../GT4HistOCR -name "*.nrm.png"); do echo convert $i $(echo $i|perl -pe s:.*GT4HistOCR/[^/]*/::|perl -pe s:/:_:|perl -pe s:nrm.png:tif:); done|sh -x
+    
+    # Now go back to the base directory. Training can start.
+    cd ../..
+
 ## Training from scratch
 
 Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. The generated data is available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/).
