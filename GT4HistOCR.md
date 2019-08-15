@@ -10,7 +10,17 @@ Springmann, Uwe, Reul, Christian, Dipper, Stefanie, & Baiter, Johannes. (2018). 
 
 ## Training from scratch
 
-Training from scratch was run with 10000, 100000, 300000 and 900000 iterations.
+Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. The generated data is available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/).
+
+### Result 10000 iterations
+
+    At iteration 9725/10000/10000, Mean rms=1.058%, delta=4.77%, char train=17.929%, word train=34.821%, skip ratio=0%,  New worst char error = 17.929 wrote checkpoint.
+    
+    Finished! Error rate = 17.396
+    [...]
+    real    83m31.333s
+    user    100m45.497s
+    sys     8m41.462s
 
 ### Result 100000 iterations
 
@@ -22,4 +32,12 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations.
     user    646m14.635s
     sys     3m19.165s
 
+### Result 300000 iterations
 
+    At iteration 102549/300000/300002, Mean rms=0.311%, delta=0.799%, char train=2.364%, word train=6.189%, skip ratio=0%,  wrote checkpoint.
+    
+    Finished! Error rate = 1.747
+    [...]
+    real    780m7.610s
+    user    3746m24.974s
+    sys     68m52.158s
