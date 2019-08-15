@@ -16,7 +16,10 @@ Springmann, Uwe, Reul, Christian, Dipper, Stefanie, & Baiter, Johannes. (2018). 
     mkdir data/GT4HistOCR
     cd data/GT4HistOCR
     wget https://zenodo.org/record/1344132/files/GT4HistOCR.tar
+    
+    # Unpack the data.
     tar xf GT4HistOCR.tar
+    for f in corpus/*.tar.bz2; do echo $f && tar xjf $f; done
     
     # Link all ground truth texts into one directory.
     cd ../ground-truth
