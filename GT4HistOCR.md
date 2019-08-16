@@ -65,3 +65,12 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
     real    780m7.610s
     user    3746m24.974s
     sys     68m52.158s
+
+## Problems
+
+### Encoding
+
+Tesseract fails to encode these ground truth texts:
+
+* dta19/1853-rosenkranz_aesthetik/03221.gt.txt: ἑαυτῳ. Daß die aus der Einheit, Verſchiedenheit, Regula—
+* dta19/1879-vischer_auch02/03739.gt.txt: Ἰάϰχε, Ἰάϰχε! Wie blitzen ihre großen Augen! Noch
