@@ -68,9 +68,17 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
 
 ## Problems
 
-### Encoding
+### Encoding failure
 
 Tesseract fails to encode these ground truth texts:
 
 * dta19/1853-rosenkranz_aesthetik/03221.gt.txt: ἑαυτῳ. Daß die aus der Einheit, Verſchiedenheit, Regula—
 * dta19/1879-vischer_auch02/03739.gt.txt: Ἰάϰχε, Ἰάϰχε! Wie blitzen ihre großen Augen! Noch
+
+### Wrong transcriptions
+
+* dta19/1879-vischer_auch02/03739.gt.txt
+
+### Transcriptions not harmonized
+
+dta uses `—` extensively as separator, for example at line endings. Others use `-` or `⸗`.
