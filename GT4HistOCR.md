@@ -73,14 +73,14 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
 ### Images for ground truth
 
 * There exist `*.bin.png` and `*.nrm.png` images? Why are there these two variants?
-* Broken image: dta19/1882-keller_sinngedicht/04970.nrm.png.
+* Broken image: [dta19/1882-keller_sinngedicht/04970.nrm.png](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1882-keller_sinngedicht/04970.nrm.png).
 
 ### Encoding failure
 
 Tesseract fails to encode these ground truth texts:
 
-* dta19/1853-rosenkranz_aesthetik/03221.gt.txt: ἑαυτῳ. Daß die aus der Einheit, Verſchiedenheit, Regula—
-* dta19/1879-vischer_auch02/03739.gt.txt: Ἰάϰχε, Ἰάϰχε! Wie blitzen ihre großen Augen! Noch
+* [dta19/1853-rosenkranz_aesthetik/03221.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1853-rosenkranz_aesthetik/03221.gt.txt): ἑαυτῳ. Daß die aus der Einheit, Verſchiedenheit, Regula— ([image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1853-rosenkranz_aesthetik/03221.nrm.png))
+* [dta19/1879-vischer_auch02/03739.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.gt.txt): Ἰάϰχε, Ἰάϰχε! Wie blitzen ihre großen Augen! Noch ([image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.nrm.png))
 
 ### Wrong transcriptions
 
