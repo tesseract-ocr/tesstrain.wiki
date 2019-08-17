@@ -6,6 +6,14 @@ GT4HistOCR is ground truth for training OCR engines on historical documents in G
 
 Springmann, Uwe, Reul, Christian, Dipper, Stefanie, & Baiter, Johannes. (2018). GT4HistOCR: Ground Truth for training OCR engines on historical documents in German Fraktur and Early Modern Latin (Version 1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.1344132 (see [fulltext](https://arxiv.org/ftp/arxiv/papers/1809/1809.05501.pdf))
 
+## Requirements
+
+Use a recent Linux distribution. Newer distributions like Debian Buster provide Tesseract, so it is not necessary to build your own Leptonica or Tesseract.
+
+Training requires much disk space, so use a working directory with at least 24 GiB free space.
+
+Training also requires much CPU resources. There must be at least 4 CPU cores available. A fast CPU with AVX support is highly recommended.
+
 ## Preparing the data for training
 
 The training data is in subdirectories and uses PNG images while _ocrd-train_ expects a flat directory with TIFF images, so some preparation is needed. TODO: This could be fixed in the future.
