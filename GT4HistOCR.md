@@ -34,6 +34,8 @@ The training data is in subdirectories and uses PNG images while _ocrd-train_ ex
     # Now go back to the base directory. Training can start.
     cd ../..
 
+Training starts with generating `box` files which also takes a lot of time.
+
 ## Training from scratch
 
 Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. The generated data is available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/).
@@ -78,10 +80,19 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
     user    11396m12.393s
     sys     164m28.908s
 
-# Result 2000000 iterations
+### Result 2000000 iterations
 
     $ make -r training MAX_ITERATIONS=2000000 MODEL_NAME=GT4HistOCR_2000000 RATIO_TRAIN=0.99
     [...]
+
+# Training for fine tuning
+
+Starting with an existing `traineddata` model requires much less iterations to achieve low error rates. The following models are candidates as a starting point:
+
+* `eng.traineddata` (English, mainly Antiqua but also some Fraktur)
+* `frk.traineddata` (German, Fraktur and some Antiqua)
+* `script/Latin.traineddata` (Western Europe, mainly Antiqua but also some Fraktur)
+* `script/Fraktur.traineddata` (Western Europe, Fraktur and some Antiqua)
 
 ## Problems
 
