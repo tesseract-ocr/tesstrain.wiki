@@ -68,6 +68,16 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
     user    3746m24.974s
     sys     68m52.158s
 
+### Result 900000 iterations
+
+    At iteration 237920/900000/900006, Mean rms=0.187%, delta=0.316%, char train=0.946%, word train=3.094%, skip ratio=0%,  wrote checkpoint.                                           
+
+    Finished! Error rate = 0.898
+    [...]
+    real    3200m2.210s
+    user    11396m12.393s
+    sys     164m28.908s
+
 ## Problems
 
 ### Images for ground truth
