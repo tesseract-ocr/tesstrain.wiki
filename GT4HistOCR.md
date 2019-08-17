@@ -86,6 +86,8 @@ Tesseract fails to encode these ground truth texts:
 
 * dta19/1879-vischer_auch02/03739.gt.txt
 
-### Transcriptions not harmonized
+### Harmonized transcriptions
 
-dta uses `—` extensively as separator, for example at line endings. Others use `-` or `⸗`.
+dta uses `—` extensively as separator, for example at line endings. Others use `-` or `⸗`. So currently the same glyph `⸗` gets at least three different transcriptions.
+
+The ground truth texts of GT4HistOCR are partially harmonized, for example all `I` were replaced by `J`. Are we sure that is required for OCR of Fraktur texts? It might be bad for those parts which use Antiqua letters where `I` and `J` are clearly distinct, and it is also unwanted for Roman numerals. Maybe this should be reverted.
