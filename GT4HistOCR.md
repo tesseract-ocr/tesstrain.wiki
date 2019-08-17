@@ -70,6 +70,11 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
 
 ## Problems
 
+### Images for ground truth
+
+* There exist `*.bin.png` and `*.nrm.png` images? Why are there these two variants?
+* Broken image: dta19/1882-keller_sinngedicht/04970.nrm.png.
+
 ### Encoding failure
 
 Tesseract fails to encode these ground truth texts:
