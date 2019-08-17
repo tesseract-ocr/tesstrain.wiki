@@ -8,6 +8,8 @@ Springmann, Uwe, Reul, Christian, Dipper, Stefanie, & Baiter, Johannes. (2018). 
 
 ## Preparing the data for training
 
+The training data is in subdirectories and uses PNG images while _ocrd-train_ expects a flat directory with TIFF images, so some preparation is needed. TODO: This could be fixed in the future.
+
     # Clone ocrd-train.
     git clone https://github.com/OCR-D/ocrd-train.git
     cd ocrd-train
@@ -21,13 +23,13 @@ Springmann, Uwe, Reul, Christian, Dipper, Stefanie, & Baiter, Johannes. (2018). 
     tar xf GT4HistOCR.tar
     for f in corpus/*.tar.bz2; do echo $f && tar xjf $f; done
     
-    # Link all ground truth texts into one directory.
+    # Link all ground truth texts into one directory (can take more than 60 min).
     cd ../ground-truth
-    for t in $(find ../GT4HistOCR -name "*.txt"); do ln -sf $t $(echo $t|perl -pe s:.*GT4HistOCR/[^/]*/::|perl -pe s:/:_:); done
+    for t in $(find ../GT4HistOCR -name "*.txt"); do ln -sf $t $(echo $t|perl -pe "s:.*GT4HistOCR/[^/]*/::; s:/:_:g"); done
     
     # Convert png images to tiff images into one directory.
-    for i in $(find ../GT4HistOCR -name "*.bin.png"); do echo convert $i $(echo $i|perl -pe s:.*GT4HistOCR/[^/]*/::|perl -pe s:/:_:|perl -pe s:bin.png:tif:); done|sh -x
-    for i in $(find ../GT4HistOCR -name "*.nrm.png"); do echo convert $i $(echo $i|perl -pe s:.*GT4HistOCR/[^/]*/::|perl -pe s:/:_:|perl -pe s:nrm.png:tif:); done|sh -x
+    for i in $(find ../GT4HistOCR -name "*.bin.png"); do echo convert $i $(echo $i|perl -pe "s:.*GT4HistOCR/[^/]*/::; s:/:_:g; s:bin.png:tif:"); done|sh -x
+    for i in $(find ../GT4HistOCR -name "*.nrm.png"); do echo convert $i $(echo $i|perl -pe "s:.*GT4HistOCR/[^/]*/::; s:/:_:g; s:nrm.png:tif:"); done|sh -x
     
     # Now go back to the base directory. Training can start.
     cd ../..
