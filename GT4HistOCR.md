@@ -78,6 +78,11 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
     user    11396m12.393s
     sys     164m28.908s
 
+# Result 2000000 iterations
+
+    $ make -r training MAX_ITERATIONS=2000000 MODEL_NAME=GT4HistOCR_2000000 RATIO_TRAIN=0.99
+    [...]
+
 ## Problems
 
 ### Images for ground truth
