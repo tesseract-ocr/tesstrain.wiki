@@ -120,6 +120,10 @@ Tesseract fails to encode these ground truth texts:
 * [dta19/1853-rosenkranz_aesthetik/03221.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1853-rosenkranz_aesthetik/03221.gt.txt): ἑαυτῳ. Daß die aus der Einheit, Verſchiedenheit, Regula— ([image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1853-rosenkranz_aesthetik/03221.nrm.png))
 * [dta19/1879-vischer_auch02/03739.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.gt.txt): Ἰάϰχε, Ἰάϰχε! Wie blitzen ihre großen Augen! Noch ([image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.nrm.png))
 
+### Tesseract fails to create lstm file
+
+Tesseract 4.0.0 does not create an lstm file for 364 images when training runs with the default settings. Example: [EarlyModernLatin/1668-Leviathan-Hobbes/00045](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/EarlyModernLatin/1668-Leviathan-Hobbes/00045.bin.png). There is no error message, so the training silently ignores those ground truth files. Using `PSM=13` allows building the missing files.
+
 ### Wrong transcriptions
 
 * dta19/1879-vischer_auch02/03739.gt.txt
