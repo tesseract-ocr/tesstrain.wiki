@@ -93,6 +93,10 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
     $ make -r training MAX_ITERATIONS=2000000 MODEL_NAME=GT4HistOCR_2000000 RATIO_TRAIN=0.99
     [...]
 
+## OCR results
+
+Some OCR results for a double page from a historic newspaper (Deutscher Reichsanzeiger) which were produced with existing models from Google and new models from the training above are also available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/results/).
+
 # Training for fine tuning
 
 Starting with an existing `traineddata` model requires much less iterations to achieve low error rates. The following models are candidates as a starting point:
