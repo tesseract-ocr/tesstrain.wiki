@@ -120,6 +120,8 @@ Tesseract fails to encode these ground truth texts:
 
 * dta19/1879-vischer_auch02/03739.gt.txt
 
+It might be possible to evaluate the existing ground truth by manual inspection of ground truth text lines which differ much from the corresponding OCR result.
+
 ### Harmonized transcriptions
 
 dta uses `—` extensively as separator, for example at line endings. Others use `-` or `⸗`. So currently the same glyph `⸗` gets at least three different transcriptions.
