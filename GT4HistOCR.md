@@ -135,3 +135,9 @@ It might be possible to evaluate the existing ground truth by manual inspection 
 dta uses `—` extensively as separator, for example at line endings. Others use `-` or `⸗`. So currently the same glyph `⸗` gets at least three different transcriptions.
 
 The ground truth texts of GT4HistOCR are partially harmonized, for example all `I` were replaced by `J`. Are we sure that is required for OCR of Fraktur texts? It might be bad for those parts which use Antiqua letters where `I` and `J` are clearly distinct, and it is also unwanted for Roman numerals. Maybe this should be reverted.
+
+## Questions
+
+### License
+
+GT4HistOCR was published using CC-BY 4.0 (see [paper](https://arxiv.org/ftp/arxiv/papers/1809/1809.05501.pdf)) or CC-BY-SA 4.0 (see [README](https://zenodo.org/record/1344132/files/README)). It is unclear what this implies for any OCR model which was trained using that data set or for text which was recognized using such models.
