@@ -100,6 +100,14 @@ This training is still running on two different machines, one using Tesseract 4.
 
     $ make -r training MAX_ITERATIONS=2000000 MODEL_NAME=GT4HistOCR_2000000 RATIO_TRAIN=0.99
     [...]
+    At iteration 395372/2000000/2000012, Mean rms=0.167%, delta=0.323%, char train=0.901%, word train=2.741%, skip ratio=0%,  wrote checkpoint.                                         
+
+    Finished! Error rate = 0.528
+    [...]
+
+    real    7697m12.388s
+    user    26882m51.379s
+    sys     353m35.842s
 
 Latest values:
 
