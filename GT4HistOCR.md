@@ -21,10 +21,16 @@ The training data is in subdirectories and uses PNG images while _ocrd-train_ ex
     # Clone ocrd-train.
     git clone https://github.com/OCR-D/ocrd-train.git
     cd ocrd-train
+    
+    # Get uncharset files for some scripts (needed for character properties).
+    cd data
+    wget https://github.com/tesseract-ocr/langdata_lstm/raw/master/Cyrillic.unicharset
+    wget https://github.com/tesseract-ocr/langdata_lstm/raw/master/Greek.unicharset
+    wget https://github.com/tesseract-ocr/langdata_lstm/raw/master/Latin.unicharset
 
     # Get the GT4HistOCR data.
-    mkdir data/GT4HistOCR
-    cd data/GT4HistOCR
+    mkdir GT4HistOCR
+    cd GT4HistOCR
     wget https://zenodo.org/record/1344132/files/GT4HistOCR.tar
     
     # Unpack the data.
@@ -152,6 +158,28 @@ There is only an [empty ground truth text file](https://ub-backup.bib.uni-mannhe
 ### Tesseract fails to create lstm files
 
 Tesseract 4.0.0 does not create an lstm file for 363 images when training runs with the default settings. Example: [EarlyModernLatin/1668-Leviathan-Hobbes/00045](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/EarlyModernLatin/1668-Leviathan-Hobbes/00045.bin.png). There is no error message, so the training silently ignores those ground truth files. Using `PSM=13` allows building the missing files.
+
+### Inherited characters
+
+Inherited characters are used for [combining characters](https://en.wikipedia.org/wiki/Combining_character). They are used in some ground truth texts. Maybe Tesseract does not handle them correctly. At least it complains about a missing file `Inherited.unicharset`:
+
+    $ combine_lang_model --input_unicharset data/foo/unicharset --script_dir data --output_dir data --lang foo
+    Loaded unicharset of size 305 from file data/foo/unicharset
+    Setting unichar properties
+    Other case T᷑ of t᷑ is not in unicharset
+    Other case Õ of õ is not in unicharset
+    Other case Ẽ of ẽ is not in unicharset
+    [...]
+    Other case H̃ of h̃ is not in unicharset
+    Setting script properties
+    Failed to load script unicharset from:data/Inherited.unicharset
+    Warning: properties incomplete for index 14 = ꝙ
+    Warning: properties incomplete for index 23 = t᷑
+    Warning: properties incomplete for index 39 = qᷓ
+    Warning: properties incomplete for index 51 = ꝗ
+    Warning: properties incomplete for index 54 = ꝗᷓ
+    Warning: properties incomplete for index 57 = ꝶ
+    [...]
 
 ### Wrong transcriptions
 
