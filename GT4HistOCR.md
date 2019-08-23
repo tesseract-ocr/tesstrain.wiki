@@ -125,7 +125,18 @@ Starting with an existing `traineddata` model requires much less iterations to a
     unicharset_extractor --output_unicharset "data/foo/unicharset" --norm_mode 1 "data/foo/all-boxes"
     Bad box coordinates in boxfile string! ﻿ 0 0 1044 71 0
 
-It looks like the box data belongs to [Kallimachos/1497-StultiferaNauis-GW5056/00401.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/Kallimachos/1497-StultiferaNauis-GW5056/00401.gt.txt) (see [image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/Kallimachos/1497-StultiferaNauis-GW5056/00401.nrm.png)). That text file looks strange in the vi editor (`S<feff>ãcta dei ſpernãt poſita decreta pauoꝛe:`). Removing the `<feff>` fixes it, but then other similar bad box coordinates are found. So there exist several ground truth text files which cause similar errors.
+It looks like the box data belongs to [Kallimachos/1497-StultiferaNauis-GW5056/00401.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/Kallimachos/1497-StultiferaNauis-GW5056/00401.gt.txt) (see [image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/Kallimachos/1497-StultiferaNauis-GW5056/00401.nrm.png)). That text file looks strange in the vi editor (`S<feff>ãcta dei ſpernãt poſita decreta pauoꝛe:`). Removing the `<feff>` fixes it, but then other similar bad box coordinates are found. So there exist several ground truth text files which cause similar errors. Here is a list of all files with `<feff>`:
+
+        geändert:       Kallimachos/1495-DasNeuNarrenschiff-GW5049/00470.gt.txt
+        geändert:       Kallimachos/1495-DasNeuNarrenschiff-GW5049/01255.gt.txt
+        geändert:       Kallimachos/1497-StultiferaNauis-GW5056/00134.gt.txt
+        geändert:       Kallimachos/1497-StultiferaNauis-GW5056/00401.gt.txt
+        geändert:       Kallimachos/1497-StultiferaNauis-GW5056/00475.gt.txt
+        geändert:       Kallimachos/1497-StultiferaNauis-GW5056/00593.gt.txt
+        geändert:       Kallimachos/1497-StultiferaNauis-GW5056/00808.gt.txt
+        geändert:       Kallimachos/1497-StultiferaNauis-GW5056/01311.gt.txt
+        geändert:       Kallimachos/1497-StultiferaNauis-GW5056/01323.gt.txt
+
 
 ### Encoding failure
 
