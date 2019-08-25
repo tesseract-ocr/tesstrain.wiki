@@ -98,21 +98,34 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
 
 This training is still running on two different machines, one using Tesseract 4.0.0 from Debian buster, one using Tesseract built from Git master. Despite the latest modifications for the ocrd-train code, both trainings show very different results. Tesseract 4.0.0 reports lots of encoding failures. The achieved CER values differ, but are in a similar range.
 
-    $ make -r training MAX_ITERATIONS=2000000 MODEL_NAME=GT4HistOCR_2000000 RATIO_TRAIN=0.99
+Intermediate values:
+
+- CER 0.561 at 368648 iterations with Tesseract Git master (433 h CPU time)
+- CER 0.606 at 254680 iterations with Tesseract 4.0.0 (350 h CPU time).
+
+#### Git master, training running on server
+
+    $ time make -r training MAX_ITERATIONS=2000000 MODEL_NAME=GT4HistOCR_2000000 RATIO_TRAIN=0.99
     [...]
     At iteration 395372/2000000/2000012, Mean rms=0.167%, delta=0.323%, char train=0.901%, word train=2.741%, skip ratio=0%,  wrote checkpoint.                                         
 
     Finished! Error rate = 0.528
     [...]
-
     real    7697m12.388s
     user    26882m51.379s
     sys     353m35.842s
 
-Latest values:
+#### 4.0.0, training running on VM
 
-- CER 0.561 at 368648 iterations with Tesseract Git master (433 h CPU time)
-- CER 0.606 at 254680 iterations with Tesseract 4.0.0 (350 h CPU time).
+    time make -r training MAX_ITERATIONS=2000000 MODEL_NAME=GT4HistOCR_2000000 RATIO_TRAIN=0.99
+    [...]
+    At iteration 357313/2000000/2004959, Mean rms=0.167%, delta=0.298%, char train=0.888%, word train=3.022%, skip ratio=0.3%,  wrote checkpoint.                                       
+
+    Finished! Error rate = 0.58
+    [...]
+    real    10690m43,457s
+    user    34225m45,698s
+    sys     396m18,729s
 
 ## OCR results
 
