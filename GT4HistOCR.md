@@ -100,7 +100,7 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
 
 ### Result 2000000 iterations
 
-This training is still running on two different machines, one using Tesseract 4.0.0 from Debian buster, one using Tesseract built from Git master. Despite the latest modifications for the ocrd-train code, both trainings show very different results. Tesseract 4.0.0 reports lots of encoding failures. The achieved CER values differ, but are in a similar range.
+This training was run on two different machines, one using Tesseract 4.0.0 from Debian buster, one using Tesseract built from Git master. Despite the latest modifications for the ocrd-train code, both trainings showed very different results. Tesseract 4.0.0 reported lots of encoding failures. The achieved CER values differ, but are in a similar range.
 
 Intermediate values:
 
