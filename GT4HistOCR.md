@@ -1,8 +1,12 @@
 # Training Fraktur from GT4HistOCR
 
+This is an intermediate report on training for Fraktur which was done at [Mannheim University Library](https://www.bib.uni-mannheim.de/) ([@UB-Mannheim](https://github.com/UB-Mannheim/)).
+It is still unfinished, so new results will be added in the future.
+
 ## What is GT4HistOCR?
 
 GT4HistOCR is ground truth for training OCR engines on historical documents in German Fraktur and Early Modern Latin.
+See this publication for details:
 
 Springmann, Uwe, Reul, Christian, Dipper, Stefanie, & Baiter, Johannes. (2018). GT4HistOCR: Ground Truth for training OCR engines on historical documents in German Fraktur and Early Modern Latin (Version 1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.1344132 (see [fulltext](https://arxiv.org/ftp/arxiv/papers/1809/1809.05501.pdf))
 
