@@ -1,7 +1,7 @@
 # Training Fraktur from GT4HistOCR
 
 This is an intermediate report on training for Fraktur which was done at [Mannheim University Library](https://www.bib.uni-mannheim.de/) ([@UB-Mannheim](https://github.com/UB-Mannheim/)).
-It is still unfinished, so new results will be added in the future.
+It is still unfinished, so new results will be added in the future. See [the latest results (2019-09-30)](#other-training).
 
 ## What is GT4HistOCR?
 
@@ -130,6 +130,29 @@ Intermediate values:
     real    10690m43,457s
     user    34225m45,698s
     sys     396m18,729s
+
+## Other training
+
+More training is currently running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/).
+Up to now, each of the training runs has consumed about 2200 hours of CPU time.
+
+### Training from scratch
+
+    lstmtraining --traineddata data/GT4HistOCR_5000000/GT4HistOCR_5000000.traineddata --net_spec [1,36,0,1 Ct3,3,16 Mp3,3 Lfys48 Lfx96 Lrx96 Lfx256 O1c305] --model_output data/GT4HistOCR_5000000/checkpoints/GT4HistOCR_5000000 --learning_rate 20e-4 --train_listfile data/GT4HistOCR_5000000/list.train --eval_listfile data/GT4HistOCR_5000000/list.eval --max_iterations 5000000
+
+Current best CER: 0.78 % at iteration 258336
+
+### Training from scratch (alternate network specification)
+
+    lstmtraining --traineddata data/GT4HistOCR_5000000-2/GT4HistOCR_5000000-2.traineddata --net_spec [1,48,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx512O1c305] --model_output data/GT4HistOCR_5000000-2/checkpoints/GT4HistOCR_5000000-2 --learning_rate 20e-4 --train_listfile data/GT4HistOCR_5000000-2/list.train --eval_listfile data/GT4HistOCR_5000000-2/list.eval --max_iterations 5000000
+
+Current best CER: 0.95 % at iteration 147211
+
+### Finetuning based on `script/Fraktur`
+
+    lstmtraining --traineddata data/Fraktur_5000000/Fraktur_5000000.traineddata --old_traineddata /usr/local/share/tessdata/tessdata_best/script/Fraktur.traineddata --continue_from data/Fraktur/Fraktur.lstm --net_spec [1,36,0,1 Ct3,3,16 Mp3,3 Lfys48 Lfx96 Lrx96 Lfx256 O1c300] --model_output data/Fraktur_5000000/checkpoints/Fraktur_5000000 --learning_rate 20e-4 --train_listfile data/Fraktur_5000000/list.train --eval_listfile data/Fraktur_5000000/list.eval --max_iterations 5000000
+
+Current best CER: 0.584 % at iteration 102422
 
 ## OCR results
 
