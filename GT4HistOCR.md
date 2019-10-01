@@ -138,19 +138,19 @@ Up to now, each of the training runs has consumed about 2200 hours of CPU time.
 
 ### Training from scratch
 
-    lstmtraining --traineddata data/GT4HistOCR_5000000/GT4HistOCR_5000000.traineddata --net_spec [1,36,0,1 Ct3,3,16 Mp3,3 Lfys48 Lfx96 Lrx96 Lfx256 O1c305] --model_output data/GT4HistOCR_5000000/checkpoints/GT4HistOCR_5000000 --learning_rate 20e-4 --train_listfile data/GT4HistOCR_5000000/list.train --eval_listfile data/GT4HistOCR_5000000/list.eval --max_iterations 5000000
+    make -r training MAX_ITERATIONS=5000000 MODEL_NAME=GT4HistOCR_5000000 RATIO_TRAIN=0.99
 
 Current best CER: 0.78 % at iteration 258336
 
 ### Training from scratch (alternate network specification)
 
-    lstmtraining --traineddata data/GT4HistOCR_5000000-2/GT4HistOCR_5000000-2.traineddata --net_spec [1,48,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx512O1c305] --model_output data/GT4HistOCR_5000000-2/checkpoints/GT4HistOCR_5000000-2 --learning_rate 20e-4 --train_listfile data/GT4HistOCR_5000000-2/list.train --eval_listfile data/GT4HistOCR_5000000-2/list.eval --max_iterations 5000000
+    make -r training NET_SPEC=[1,48,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx512O1c###] MAX_ITERATIONS=5000000 MODEL_NAME=GT4HistOCR_5000000-2 RATIO_TRAIN=0.99
 
 Current best CER: 0.95 % at iteration 147211
 
 ### Finetuning based on `script/Fraktur`
 
-    lstmtraining --traineddata data/Fraktur_5000000/Fraktur_5000000.traineddata --old_traineddata /usr/local/share/tessdata/tessdata_best/script/Fraktur.traineddata --continue_from data/Fraktur/Fraktur.lstm --net_spec [1,36,0,1 Ct3,3,16 Mp3,3 Lfys48 Lfx96 Lrx96 Lfx256 O1c300] --model_output data/Fraktur_5000000/checkpoints/Fraktur_5000000 --learning_rate 20e-4 --train_listfile data/Fraktur_5000000/list.train --eval_listfile data/Fraktur_5000000/list.eval --max_iterations 5000000
+    make -r training START_MODEL=Fraktur TESSDATA=/usr/local/share/tessdata/tessdata_best/script MAX_ITERATIONS=5000000 MODEL_NAME=Fraktur_5000000 RATIO_TRAIN=0.99
 
 Current best CER: 0.584 % at iteration 102422
 
