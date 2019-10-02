@@ -20,11 +20,11 @@ Training also requires much CPU resources. There must be at least 4 CPU cores av
 
 ## Preparing the data for training
 
-The training data is in subdirectories and uses PNG images while _ocrd-train_ expects a flat directory with TIFF images, so some preparation is needed. TODO: This could be fixed in the future.
+The training data is in subdirectories and uses PNG images while _tesstrain_ expects a flat directory with TIFF images, so some preparation is needed. TODO: This was fixed in the latest version.
 
-    # Clone ocrd-train.
-    git clone https://github.com/OCR-D/ocrd-train.git
-    cd ocrd-train
+    # Clone tesstrain.
+    git clone https://github.com/tesseract-ocr/tesstrain.git
+    cd tesstrain
     
     # Get uncharset files for some scripts (needed for character properties).
     cd data
@@ -100,7 +100,7 @@ Training from scratch was run with 10000, 100000, 300000 and 900000 iterations. 
 
 ### Result 2000000 iterations
 
-This training was run on two different machines, one using Tesseract 4.0.0 from Debian buster, one using Tesseract built from Git master. Despite the latest modifications for the ocrd-train code, both trainings showed very different results. Tesseract 4.0.0 reported lots of encoding failures. The achieved CER values differ, but are in a similar range.
+This training was run on two different machines, one using Tesseract 4.0.0 from Debian buster, one using Tesseract built from Git master. Despite the latest modifications for the tesstrain code, both trainings showed very different results. Tesseract 4.0.0 reported lots of encoding failures. The achieved CER values differ, but are in a similar range.
 
 Intermediate values:
 
