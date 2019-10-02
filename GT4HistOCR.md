@@ -41,6 +41,9 @@ The training data is in subdirectories and uses PNG images while _tesstrain_ exp
     tar xf GT4HistOCR.tar
     for f in corpus/*.tar.bz2; do echo $f && tar xjf $f; done
     
+    # Optionally remove the tar archives which are no longer needed.
+    rm -r GT4HistOCR.tar corpus
+    
     # Link all ground truth texts into one directory (can take more than 60 min).
     cd ../ground-truth
     for t in $(find ../GT4HistOCR -name "*.txt"); do ln -sf $t $(echo $t|perl -pe "s:.*GT4HistOCR/[^/]*/::; s:/:_:g"); done
