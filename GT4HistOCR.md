@@ -235,6 +235,8 @@ Inherited characters are used for [combining characters](https://en.wikipedia.or
     Warning: properties incomplete for index 57 = ꝶ
     [...]
 
+The [transcription](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/EarlyModernLatin/1476-SpeculumNaturale-Beauvais/01737.gt.txt) for [EarlyModernLatin/1476-SpeculumNaturale-Beauvais/01737.bin.png](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/EarlyModernLatin/1476-SpeculumNaturale-Beauvais/01737.bin.png) contains an inherited character ` ̃` which can cause a wrong unicharset for Tesseract. It also looks like a wrong transcription, so removing that character is suggested.
+
 ### Wrong transcriptions
 
 * dta19/1879-vischer_auch02/03739.gt.txt
