@@ -44,6 +44,9 @@ The training data is in subdirectories and uses PNG images while _tesstrain_ exp
     # Optionally remove the tar archives which are no longer needed.
     rm -r GT4HistOCR.tar corpus
     
+    # Remove BOM from some GT texts.
+    perl -pi -e s/$'\xEF\xBB\xBF'//g $(find Kallimachos/149* -name "*.gt.txt"|xargs grep -rl $'\xEF\xBB\xBF')
+
     # Link all ground truth texts into one directory (can take more than 60 min).
     cd ../ground-truth
     for t in $(find ../GT4HistOCR -name "*.txt"); do ln -sf $t $(echo $t|perl -pe "s:.*GT4HistOCR/[^/]*/::; s:/:_:g"); done
