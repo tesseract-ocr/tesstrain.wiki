@@ -177,7 +177,7 @@ Starting with an existing `traineddata` model requires much less iterations to a
 
 ### Images for ground truth
 
-* There exist `*.bin.png` and `*.nrm.png` images? Why are there these two variants?
+* There exist `*.bin.png` and `*.nrm.png` images. Why are there these two variants? All `nrm.png` files are 8-bit grayscale. So are most `bin.png` files, only a few of them are 1-bit grayscale.
 * Broken image: [dta19/1882-keller_sinngedicht/04970.nrm.png](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1882-keller_sinngedicht/04970.nrm.png).
 
 ### Bad box file
