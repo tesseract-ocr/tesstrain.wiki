@@ -240,9 +240,9 @@ Inherited characters are used for [combining characters](https://en.wikipedia.or
 
 The [transcription](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/EarlyModernLatin/1476-SpeculumNaturale-Beauvais/01737.gt.txt) for [EarlyModernLatin/1476-SpeculumNaturale-Beauvais/01737.bin.png](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/EarlyModernLatin/1476-SpeculumNaturale-Beauvais/01737.bin.png) contains an inherited character ` ̃` which can cause a wrong unicharset for Tesseract. It also looks like a wrong transcription, so removing that character is suggested.
 
-### Wrong transcriptions
+### Mismatch image - transcriptions
 
-* dta19/1879-vischer_auch02/03739.gt.txt
+* [dta19/1879-vischer_auch02/03739.gt.txt]((https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.gt.txt) contains accent were the line image doesn't. The original image shows the accent, so this mismatch is a binarization artifact.
 
 It might be possible to evaluate the existing ground truth by manual inspection of ground truth text lines which differ much from the corresponding OCR result.
 
