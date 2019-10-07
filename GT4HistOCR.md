@@ -242,7 +242,7 @@ The [transcription](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/dat
 
 ### Mismatch image - transcriptions
 
-* [dta19/1879-vischer_auch02/03739.gt.txt]((https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.gt.txt) contains accent were the line image doesn't. The original image shows the accent, so this mismatch is a binarization artifact.
+* [dta19/1879-vischer_auch02/03739.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.gt.txt) contains accent were the line image doesn't. The original image shows the accent, so this mismatch is a binarization artifact.
 
 It might be possible to evaluate the existing ground truth by manual inspection of ground truth text lines which differ much from the corresponding OCR result.
 
