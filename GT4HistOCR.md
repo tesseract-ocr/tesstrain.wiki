@@ -139,7 +139,7 @@ Intermediate values:
 
 ## Other training
 
-More training is currently (September/October 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 2700 hours of CPU time.
+More training is currently (September/October 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 3100 hours of CPU time.
 
 For this training, all known problems in the GT4HistOCR ground truth texts were fixed. In addition, upper case "J" in Roman numerals and before lower case consonants was replaced by "I".
 
@@ -147,7 +147,7 @@ For this training, all known problems in the GT4HistOCR ground truth texts were 
 
     make -r training MAX_ITERATIONS=5000000 MODEL_NAME=GT4HistOCR_5000000 RATIO_TRAIN=0.99
 
-Current best CER: 0.78 % at iteration 258336
+Current best CER: 0.70 % at iteration 354676
 
 ### Training from scratch (alternate network specification)
 
@@ -212,8 +212,8 @@ This is caused by a mismatch of unicode characters in those ground truth texts a
 
 There are 771 unnormalized ground truth texts in the GT4HistOCR data set:
 
-* dta19/1879-vischer_auch02/03739.gt.txt
 * dta19/1853-rosenkranz_aesthetik/03221.gt.txt
+* dta19/1879-vischer_auch02/03739.gt.txt
 * Kallimachos/1488-Heiligenleben-GWM11407/ (many)
 
 ### Missing ground truth
