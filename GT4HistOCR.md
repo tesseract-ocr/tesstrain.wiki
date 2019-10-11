@@ -106,7 +106,7 @@ Training from scratch was run in August 2019 with latest Tesseract (git master) 
 
 ### Result 2000000 iterations
 
-This training was run on two different machines, one using Tesseract 4.0.0 from Debian buster, one using Tesseract built from Git master. Despite the latest modifications for the tesstrain code, both trainings showed very different results. Tesseract 4.0.0 reported lots of encoding failures. The achieved CER values differ, but are in a similar range.
+This training was run on two different machines, one using Tesseract 4.0.0 from Debian buster, one using Tesseract built from Git master. Despite the latest modifications for the tesstrain code, both trainings showed very different results. Tesseract 4.0.0 reported lots of encoding failures (caused by unnormalized ground truth texts). The achieved CER values differ, but are in a similar range.
 
 Intermediate values:
 
@@ -207,6 +207,8 @@ Tesseract fails to encode these ground truth texts:
 
 * [dta19/1853-rosenkranz_aesthetik/03221.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1853-rosenkranz_aesthetik/03221.gt.txt): ἑαυτῳ. Daß die aus der Einheit, Verſchiedenheit, Regula— ([image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1853-rosenkranz_aesthetik/03221.nrm.png))
 * [dta19/1879-vischer_auch02/03739.gt.txt](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.gt.txt): Ἰάϰχε, Ἰάϰχε! Wie blitzen ihre großen Augen! Noch ([image](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1879-vischer_auch02/03739.nrm.png))
+
+This is caused by a mismatch of unicode characters in those ground truth texts and the generated `unicharset`. The unicode characters in the ground truth are not normalized, and so they are in the derives `box` and `lstmf` files, while those in the `unicharset` are normalized.
 
 ### Missing ground truth
 
