@@ -210,6 +210,12 @@ Tesseract fails to encode these ground truth texts:
 
 This is caused by a mismatch of unicode characters in those ground truth texts and the generated `unicharset`. The unicode characters in the ground truth are not normalized, and so they are in the derives `box` and `lstmf` files, while those in the `unicharset` are normalized.
 
+There are 771 unnormalized ground truth texts in the GT4HistOCR data set:
+
+* dta19/1879-vischer_auch02/03739.gt.txt
+* dta19/1853-rosenkranz_aesthetik/03221.gt.txt
+* Kallimachos/1488-Heiligenleben-GWM11407/ (many)
+
 ### Missing ground truth
 
 There is only an [empty ground truth text file](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1819-goerres_revolution/01305.gt.txt) for [dta19/1819-goerres_revolution/01305](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ground-truth/GT4HistOCR/dta19/1819-goerres_revolution/01305.nrm.png). Either remove that data or enter the missing text `Welt und Leben zu beherrschen wissen ; nicht Feldher⸗`.
