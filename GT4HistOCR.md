@@ -1,7 +1,7 @@
 # Training Fraktur from GT4HistOCR
 
 This is an intermediate report on training for Fraktur which was done at [Mannheim University Library](https://www.bib.uni-mannheim.de/) ([@UB-Mannheim](https://github.com/UB-Mannheim/)).
-It is still unfinished, so new results will be added in the future. See [the latest results (2019-09-30)](#other-training).
+It is still unfinished, so new results will be added in the future. See [the latest results (2019-10-11)](#other-training).
 
 ## What is GT4HistOCR?
 
