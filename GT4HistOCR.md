@@ -139,7 +139,7 @@ Intermediate values:
 
 ## Other training
 
-More training is currently (September/October 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 3100 hours of CPU time.
+More training is currently (September/October 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 3200 hours of CPU time.
 
 For this training, all known problems in the GT4HistOCR ground truth texts were fixed. In addition, upper case "J" in Roman numerals and before lower case consonants was replaced by "I".
 
@@ -159,7 +159,7 @@ Current best CER: 0.95 % at iteration 147211
 
     make -r training START_MODEL=Fraktur TESSDATA=/usr/local/share/tessdata/tessdata_best/script MAX_ITERATIONS=5000000 MODEL_NAME=Fraktur_5000000 RATIO_TRAIN=0.99
 
-Current best CER: 0.547 % at iteration 145243
+Current best CER: 0.529 % at iteration 170345
 
 This is the best CER achieved so far.
 
