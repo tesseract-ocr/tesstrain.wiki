@@ -167,7 +167,9 @@ This is the best CER achieved so far.
 
 Some OCR results for a double page from a historic newspaper (Deutscher Reichsanzeiger) which were produced with existing models from Google and new models from the training above are also available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/results/).
 
-# Training for fine tuning
+The [current best models](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/Fraktur_5000000/) from fine tuning of Tesseract's script/Fraktur model show a significant better CER for [selected samples](https://github.com/UB-Mannheim/Reichsanzeiger/wiki/Text-recognition#accuracy). Using the new best model reduces the CER from 3.8 % to 2.4 %. The combination of all three best models achieves a CER of 2.2 %.
+
+## Training for fine tuning
 
 Starting with an existing `traineddata` model requires much less iterations to achieve low error rates. The following models are candidates as a starting point:
 
