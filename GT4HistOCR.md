@@ -47,6 +47,9 @@ The training data is in subdirectories and uses PNG images while _tesstrain_ exp
     # Remove wrong execute flag from files.
     find dta19 EarlyModernLatin Kallimachos RefCorpus-ENHG-Incunabula RIDGES-Fraktur models -type f | xargs chmod -x
     
+    # Remove broken image.
+    rm dta19/1882-keller_sinngedicht/04970.nrm.png
+    
     # Remove BOM from some GT texts.
     perl -pi -e s/$'\xEF\xBB\xBF'//g $(find Kallimachos/149* -name "*.gt.txt"|xargs grep -rl $'\xEF\xBB\xBF')
     
