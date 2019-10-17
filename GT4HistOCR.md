@@ -54,6 +54,9 @@ The training data is in subdirectories and uses PNG images while _tesstrain_ exp
     ../../normalize.py dta19/{1853-rosenkranz_aesthetik/03221.gt.txt,1879-vischer_auch02/03739.gt.txt}
     ../../normalize.py Kallimachos/1488-Heiligenleben-GWM11407/*
     
+    # Add missing GT text.
+    echo "Welt und Leben zu beherrschen wissen ; nicht Feldher⸗" >dta19/1819-goerres_revolution/01305.gt.txt 
+    
     # Link all ground truth texts into one directory (can take more than 60 min).
     cd ../ground-truth
     for t in $(find ../GT4HistOCR -name "*.txt"); do ln -sf $t $(echo $t|perl -pe "s:.*GT4HistOCR/[^/]*/::; s:/:_:g"); done
