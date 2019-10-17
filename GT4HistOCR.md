@@ -59,7 +59,9 @@ The training data is in subdirectories and uses PNG images while _tesstrain_ exp
     
     # Add missing GT text.
     echo "Welt und Leben zu beherrschen wissen ; nicht Feldher⸗" >dta19/1819-goerres_revolution/01305.gt.txt 
-    
+
+The remaining commands are only needed for older versions of `tesstrain` which could only handle flat directories with `*.tif` files.
+
     # Link all ground truth texts into one directory (can take more than 60 min).
     cd ../ground-truth
     for t in $(find ../GT4HistOCR -name "*.txt"); do ln -sf $t $(echo $t|perl -pe "s:.*GT4HistOCR/[^/]*/::; s:/:_:g"); done
