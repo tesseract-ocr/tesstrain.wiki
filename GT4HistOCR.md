@@ -44,6 +44,9 @@ The training data is in subdirectories and uses PNG images while _tesstrain_ exp
     # Optionally remove the tar archives which are no longer needed.
     rm -r GT4HistOCR.tar corpus
     
+    # Remove wrong execute flag from files.
+    find dta19 EarlyModernLatin Kallimachos RefCorpus-ENHG-Incunabula RIDGES-Fraktur models -type f | xargs chmod -x
+    
     # Remove BOM from some GT texts.
     perl -pi -e s/$'\xEF\xBB\xBF'//g $(find Kallimachos/149* -name "*.gt.txt"|xargs grep -rl $'\xEF\xBB\xBF')
 
