@@ -8,6 +8,37 @@ Guenter Muehlberger, & Guenter Hackl. (2019). NewsEye / READ OCR training datase
 
 The transcription uses level 1 according to the [OCR-D transcription guidelines](https://ocr-d.github.io/gt//trans_documentation/transkription.html) (German).
 
+## Preparing the data for training
+
+The files needed for training with `tesstrain` can be extracted from the data set with `page2img.py` which is part of [OCR-D/format-converters](https://github.com/OCR-D/format-converters). The current code needs a [patch](https://github.com/OCR-D/format-converters/pull/12/files) for PAGE files from Transkribus like those in the data set.
+
+    # Get the data set.
+    wget https://zenodo.org/record/3387369/files/TrainingSet_ONB_Newseye_GT_M1+.zip
+    wget https://zenodo.org/record/3387369/files/ValidationSet_ONB_Newseye_GT_M1+.zip
+
+    # Unzip the data.
+    unzip TrainingSet_ONB_Newseye_GT_M1+.zip
+    unzip ValidationSet_ONB_Newseye_GT_M1+.zip
+
+    # Optionally remove the zip files which are no longer needed.
+    rm TrainingSet_ONB_Newseye_GT_M1+.zip ValidationSet_ONB_Newseye_GT_M1+.zip
+
+    # Get the data needed for tesstrain.
+    for set in TrainingSet_ONB_Newseye_GT_M1 ValidationSet_ONB_Newseye_GT_M1; do
+      cd $set
+      for xml in *.xml; do
+        dir=gt/$(basename $xml .xml)
+        echo $xml
+        mkdir -p $dir
+        python PATH/format-converters/page2img.py --text --out-dir $dir --page-version 2013-07-15 $xml
+      done
+      cd ..
+    done
+
+    # Fix names of text files.
+    # tbd.
+    # ...
+
 ## Known problems
 
 ### PAGE files
