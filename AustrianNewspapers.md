@@ -6,6 +6,8 @@ Austrian Newspapers is a ground truth data set created with Transkribus from Aus
 
 Guenter Muehlberger, & Guenter Hackl. (2019). NewsEye / READ OCR training dataset from Austrian Newspapers (19th C.) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3387369
 
+The transcription uses level 1 according to the [OCR-D transcription guidelines](https://ocr-d.github.io/gt//trans_documentation/transkription.html) (German).
+
 ## Known problems
 
 ### PAGE files
