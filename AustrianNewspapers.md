@@ -67,6 +67,51 @@ The TIFF files are even smaller. While the JPEG files use 8 bit grayscale, the T
 
 The ground truth files contain 80 Latin characters (not only from the German alphabet) and 67 other characters (even rare ones like `⅜` or `∆`), but important characters like `²` (superscript two) or `ſ` (long s) are missing.
 
-As expected for human made transcriptions there is also a certain error rate in the ground truth. Examples: `Sparberde` (should be Sparherde).
+The transcription uses place holders for characters which could not be identified, for example `bi###g` (billig). This affects about 257 lines.
 
-The transcription also uses place holders for characters which could not be identified, for example `bi###g` (billig). This affects about 257 lines.
+As expected for human made transcriptions there is also a certain error rate in the ground truth. Typical Fraktur confusions like f / long s, u / n occur often. Other examples: `Sparberde` (should be Sparherde).
+
+Here are more examples:
+
+    diff --git a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_126.gt.txt b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_126.gt.txt
+    index 5a7a60a4..ee390841 100644
+    --- a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_126.gt.txt
+    +++ b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_126.gt.txt
+    @@ -1 +1 @@
+    -— Wir haben gestern non dem merkwürdigen Tadel
+    +— Wir haben gestern von dem merkwürdigen Tadel
+    diff --git a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_127.gt.txt b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_127.gt.txt
+    index 7c4e23d4..d4e2c3ec 100644
+    --- a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_127.gt.txt
+    +++ b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_127.gt.txt
+    @@ -1 +1 @@
+    -erzahlt, den der Colberger Bürgermeister van dem vorgesezten
+    +erzählt, den der Colberger Bürgermeister von dem vorgesetzten
+    diff --git a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_142.gt.txt b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_142.gt.txt
+    index 0f94eb05..f5bc489e 100644
+    --- a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_142.gt.txt
+    +++ b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_142.gt.txt
+    @@ -1 +1 @@
+    -Stadt aufs tieffte. In der Stadtverordnetensitzung vom 1. Juli
+    +Stadt aufs tiefste. In der Stadtverordnetensitzung vom 1. Juli
+    diff --git a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_156.gt.txt b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_156.gt.txt
+    index 6a55c966..09cec4ff 100644
+    --- a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_156.gt.txt
+    +++ b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_156.gt.txt
+    @@ -1 +1 @@
+    -Volksversammlung gestattet wurden, die von den Freisinnigen
+    +Volksversammlung gestattet wvrden, die von den Freisinnigen
+    diff --git a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_198.gt.txt b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_198.gt.txt
+    index ec589592..19edbefe 100644
+    --- a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_198.gt.txt
+    +++ b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_198.gt.txt
+    @@ -1 +1 @@
+    -als Konservativer anftretender Schuhmachenneister. Es ist in
+    +als Konservativer auftretender Schuhmachermeister. Es ist in
+    diff --git a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_217.gt.txt b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_217.gt.txt
+    index dac61928..8271d184 100644
+    --- a/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_217.gt.txt
+    +++ b/gt/eval/ONB_aze_18950706_4/ONB_aze_18950706_4.jpg_tl_217.gt.txt
+    @@ -1 +1 @@
+    -die Versammlung im Strandschloffe unangenehm gewesen ist.
+    +die Versammlung im Strandschlosse unangenehm gewesen ist.
