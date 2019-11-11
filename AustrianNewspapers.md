@@ -65,4 +65,8 @@ The TIFF files are even smaller. While the JPEG files use 8 bit grayscale, the T
 
 ## Transcriptions
 
-The ground truth files contain 80 Latin characters and 67 other characters (even rare ones like `⅜` or `∆`), but important characters like `2n
+The ground truth files contain 80 Latin characters (not only from the German alphabet) and 67 other characters (even rare ones like `⅜` or `∆`), but important characters like `²` (superscript two) or `ſ` (long s) are missing.
+
+As expected for human made transcriptions there is also a certain error rate in the ground truth. Examples: `Sparberde` (should be Sparherde).
+
+The transcription also uses place holders for characters which could not be identified, for example `bi###g` (billig). This affects about 257 lines.
