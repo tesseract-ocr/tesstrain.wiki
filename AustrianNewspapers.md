@@ -4,7 +4,7 @@
 
 Austrian Newspapers is a ground truth data set created with Transkribus from Austrian newspapers by the Austrian National Library (Österreichische Nationalbibliothek). See this publication for details:
 
-Günter Muehlberger, & Günter Hackl. (2019). NewsEye / READ OCR training dataset from Austrian Newspapers (19th C.) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3387369
+Günter Mühlberger, & Günter Hackl. (2019). NewsEye / READ OCR training dataset from Austrian Newspapers (19th C.) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3387369
 
 The transcription uses level 1 according to the [OCR-D transcription guidelines](https://ocr-d.github.io/gt//trans_documentation/transkription.html) (German).
 
@@ -59,9 +59,17 @@ The data set includes a mixture of image files in JPEG and TIFF format in variou
     TrainingSet_ONB_Newseye_GT_M1+/ONB_krz_19110701_008.jpg: JPEG image data, JFIF standard 1.01, resolution (DPI), density 332x332, segment length 16, baseline, precision 8, 2746x3589, components 3
     TrainingSet_ONB_Newseye_GT_M1+/ONB_krz_19110701_013.jpg: JPEG image data, JFIF standard 1.01, resolution (DPI), density 334x334, segment length 16, baseline, precision 8, 2763x3576, components 3
 
-The JPEG files are surprisingly small, so the real resolution might by 150 x 150.
+The JPEG files are surprisingly small, so the real resolution might be 150 x 150.
 
 The TIFF files are even smaller. While the JPEG files use 8 bit grayscale, the TIFF files are binarized images.
+
+## Line segmentation
+
+A significant number of line images has problems.
+
+Some images are too short. To work around this, the baseline length can be used.
+
+Other line images show large parts of neighboring lines or even two complete lines.
 
 ## Transcriptions
 
