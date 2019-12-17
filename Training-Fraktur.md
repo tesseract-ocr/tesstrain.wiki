@@ -1,6 +1,7 @@
 # Training Fraktur
 
 This is a collection of sources for training OCR models which can be used to recognize Fraktur.
+A more complete list which is not restricted to Fraktur only can be found at https://github.com/cneud/ocr-gt.
 
 ## Austrian Newspapers
 
