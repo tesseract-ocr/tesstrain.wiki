@@ -1,7 +1,7 @@
 # Training Fraktur from GT4HistOCR
 
 This is an intermediate report on training for Fraktur which was done at [Mannheim University Library](https://www.bib.uni-mannheim.de/) ([@UB-Mannheim](https://github.com/UB-Mannheim/)).
-It is still unfinished, so new results will be added in the future. See [the latest results (2019-12-18)](#other-training).
+It is still unfinished, so new results will be added in the future. See [the latest results (2020-01-01)](#other-training).
 
 ## What is GT4HistOCR?
 
@@ -154,21 +154,25 @@ Intermediate values:
 
 ## Other training
 
-More training is currently (since September 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 8500 hours of CPU time.
+More training is currently (since September 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 9500 hours of CPU time.
 
 For this training, all known problems in the GT4HistOCR ground truth texts were fixed. In addition, upper case "J" in Roman numerals and before lower case consonants was replaced by "I".
 
 ### Training from scratch
 
-    make -r training MAX_ITERATIONS=5000000 MODEL_NAME=GT4HistOCR_5000000 RATIO_TRAIN=0.99
+This training was running from 2019-09-04 until 2020-01-02.
 
-Current best CER: 0.575 % at iteration 401209
+    make -r training MAX_ITERATIONS=5000000 MODEL_NAME=GT4HistOCR_5000000 RATIO_TRAIN=0.99
+    [...]
+    At iteration 819826/5000000/5000032, Mean rms=0.198%, delta=0.477%, char train=1.296%, word train=3.322%, skip ratio=0%,  wrote checkpoint.
+
+    Finished! Error rate = 0.568
 
 ### Training from scratch (alternate network specification)
 
     make -r training NET_SPEC=[1,48,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx512O1c###] MAX_ITERATIONS=5000000 MODEL_NAME=GT4HistOCR_5000000-2 RATIO_TRAIN=0.99
 
-Current best CER: 0.721 % at iteration 360765
+Current best CER: 0.654 % at iteration 425140
 
 ### Finetuning based on `script/Fraktur`
 
