@@ -10,3 +10,4 @@ Training from synthetic images is supported by training scripts (Shell, Python) 
 
 * Training Fraktur with [Austrian Newspapers](AustrianNewspapers)
 * Training Fraktur with [GT4HistOCR](GT4HistOCR)
+* Training Handwritten Text with [German Konzilsprotokolle](German-Konzilsprotokolle)
