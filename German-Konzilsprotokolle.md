@@ -60,7 +60,7 @@ ocrd-olena-binarize -I PAGE -O WOLF,WOLF-IMG -m mets.xml -p <(echo '{"impl":"wol
 ocrd-cis-ocropy-denoise -I WOLF -O DENOISE,DENOISE-IMG -m mets.xml -p '{"level-of-operation": "line"}'
 ```
 This results in shiny line images. E.g.,
-![Example for an optimized line.](https://files.gitter.im/OCR-D/Lobby/p4sf/LINES_WOLF_0005_r1_r1l26.bin.png)
+![Example for an optimized line.](https://files.gitter.im/wrznr/tASI/OCR-D-IMG-DESPECK_0005_r1_r1l26.png)
 Those can be extracted and accompanied with the corresponding GT using
 ```
 ocrd-segment-extract-lines -I DENOISE -O LINES -m mets.xml
