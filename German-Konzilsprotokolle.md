@@ -54,4 +54,14 @@ Repeat these steps for the other `Copy_of_` directories as well.
 
 ### Preparing and extracting line images for training Tesseract
 
-As an initial setup, we choose binarization following [Wolf et al. (2002)](https://ieeexplore.ieee.org/abstract/document/1048482) and denoising (aka. despeckling) as provided by [`ocropy`](https://github.com/tmbdev/ocropy).
+As an initial setup, we choose binarization following [Wolf et al. (2002)](https://ieeexplore.ieee.org/abstract/document/1048482) and denoising (aka. despeckling) as provided by [`ocropy`](https://github.com/tmbdev/ocropy). Both operations can be comfortably applied to the existing line annotations using the corresponding OCR-D interfaces:
+```
+ocrd-olena-binarize -I PAGE -O WOLF,WOLF-IMG -m mets.xml -p <(echo '{"impl":"wolf"}')
+ocrd-cis-ocropy-denoise -I WOLF -O DENOISE,DENOISE-IMG -m mets.xml -p '{"level-of-operation": "line"}'
+```
+This results in shiny line images. E.g.,
+![Example for an optimized line.](https://files.gitter.im/OCR-D/Lobby/p4sf/LINES_WOLF_0005_r1_r1l26.bin.png)
+Those can be extracted and accompanied with the corresponding GT using
+```
+ocrd-segment-extract-lines -I DENOISE -O LINES -m mets.xml
+```
