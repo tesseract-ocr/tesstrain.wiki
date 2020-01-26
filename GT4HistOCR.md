@@ -1,7 +1,7 @@
 # Training Fraktur from GT4HistOCR
 
 This is an intermediate report on training for Fraktur which was done at [Mannheim University Library](https://www.bib.uni-mannheim.de/) ([@UB-Mannheim](https://github.com/UB-Mannheim/)).
-It is still unfinished, so new results will be added in the future. See [the latest results (2020-01-01)](#other-training).
+It is still unfinished, so new results will be added in the future. See [the latest results (2020-01-24)](#other-training).
 
 ## What is GT4HistOCR?
 
@@ -154,7 +154,7 @@ Intermediate values:
 
 ## Other training
 
-More training is currently (since September 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 9500 hours of CPU time.
+More training is currently (since September 2019) running on a virtual machine in the [bwCloud](https://www.bw-cloud.org/). It is based on Git master (7a7704bc94e1942ee10047970b6c93e4871b2cd8) which can directly handle the images from GT4HistOCR, so no conversion to TIFF is needed. Up to now, each of the training runs has consumed about 11000 hours of CPU time.
 
 For this training, all known problems in the GT4HistOCR ground truth texts were fixed. In addition, upper case "J" in Roman numerals and before lower case consonants was replaced by "I".
 
@@ -178,7 +178,7 @@ Current best CER: 0.654 % at iteration 425140
 
     make -r training START_MODEL=Fraktur TESSDATA=/usr/local/share/tessdata/tessdata_best/script MAX_ITERATIONS=5000000 MODEL_NAME=Fraktur_5000000 RATIO_TRAIN=0.99
 
-Current best CER: 0.364 % at iteration 378316.
+Current best CER: 0.334 % at iteration 450937.
 
 This is the best CER achieved so far.
 
