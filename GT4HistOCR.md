@@ -1,7 +1,7 @@
 # Training Fraktur from GT4HistOCR
 
 This is an intermediate report on training for Fraktur which was done at [Mannheim University Library](https://www.bib.uni-mannheim.de/) ([@UB-Mannheim](https://github.com/UB-Mannheim/)).
-It is still unfinished, so new results will be added in the future. See [the latest results (2020-01-28)](#other-training).
+It is still unfinished, so new results will be added in the future. See [the latest results (2020-02-04)](#other-training).
 
 ## What is GT4HistOCR?
 
@@ -172,7 +172,7 @@ This training was running from 2019-09-04 until 2020-01-02.
 
     make -r training NET_SPEC=[1,48,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx512O1c###] MAX_ITERATIONS=5000000 MODEL_NAME=GT4HistOCR_5000000-2 RATIO_TRAIN=0.99
 
-Current best CER: 0.573 % at iteration 487070 (11800 hours CPU time)
+Current best CER: 0.521 % at iteration 503468 (12000 hours CPU time)
 
 ### Finetuning based on `script/Fraktur`
 
