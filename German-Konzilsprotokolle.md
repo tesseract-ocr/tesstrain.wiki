@@ -4,8 +4,11 @@ The question whether Tesseract works for handwritten text recognition has been a
 
 ## The data
 
-We used a data set which was created in the context of the [READ project](https://read.transkribus.eu/) by Dirk Alvermann ([Universitätsarchiv Greifswald](https://www.uni-greifswald.de/universitaet/einrichtungen/archiv/ueber-uns/mitarbeitende/)) and has been published via [Zenodo](https://doi.org/10.5281/zenodo.215383
-) by Tobias Grüning et al. (2016). It contains 8 770 transcribed text lines of handwritten historical documents from the late 18th century. They are represented as image-PAGE-XML pairs.
+We used a data set which was created in the context of the [READ project](https://read.transkribus.eu/) by Dirk Alvermann ([Universitätsarchiv Greifswald](https://www.uni-greifswald.de/universitaet/einrichtungen/archiv/ueber-uns/mitarbeitende/)) and has been published via Zenodo:
+
+_Tobias Grüning, Gundram Leifert, Johannes Michael, Tobias Strauß, Max Weidemann, Roger Labahn. (2016). read_dataset_german_konzilsprotokolle [Data set]. Zenodo. http://doi.org/10.5281/zenodo.215383_
+
+It contains 8 770 transcribed text lines of handwritten historical documents from the late 18th century. They are represented as image-PAGE-XML pairs.
 
 ## Preparations
 
