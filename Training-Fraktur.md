@@ -1,3 +1,31 @@
+# Tesseract standard Fraktur Models
+
+Tesseract comes with several models which are specialized for Fraktur texts.
+
+- [dan_frak](https://github.com/tesseract-ocr/tessdata/blob/master/dan_frak.traineddata)
+- [deu_frak](https://github.com/tesseract-ocr/tessdata/blob/master/deu_frak.traineddata)
+- [slk_frak](https://github.com/tesseract-ocr/tessdata/blob/master/slk_frak.traineddata)
+- [frk](https://github.com/tesseract-ocr/tessdata/blob/master/frk.traineddata)
+- [script/Fraktur](https://github.com/tesseract-ocr/tessdata/blob/master/script/Fraktur.traineddata)
+
+Those models also support historic and modern Antiqua scripts.
+
+Some other models are primarly made for modern Antiqua scripts, but have a very limited ability to recognize Fraktur and historic Antiqua, too.
+
+- [lat](https://github.com/tesseract-ocr/tessdata/blob/master/lat.traineddata)
+- [script/Latin](https://github.com/tesseract-ocr/tessdata/blob/master/script/Latin.traineddata)
+
+Neither of the above models is really good as a general model for Fraktur and historic Antiqua texts because each of them has specific problems.
+
+`dan_frak`, `deu_frak` and `slk_frak` are language specific, so they only support a limited set of characters.
+They can only be used with the old legacy recognizer, not with the newer LSTM (neural network) recognizer.
+Typically (not always!) the results from the legacy recognizer are worse than those from the LSTM recognizer.
+
+`frk` supports the German character set, but important characters like for example `§` are missing and will never be recognized. In addition, some ligatures like `ch` and `ck` were trained wrongly and will therefore be recognized as `<` and `>`. `script/Fraktur` supports a larger international character set, but otherwise has the same issues as `frk`.
+
+So to summarize, other models are needed for Fraktur and historic Antiqua.
+Such models can be trained either from scratch or based on one of the existing standard models.
+
 # Training Fraktur
 
 This is a collection of sources for training OCR models which can be used to recognize Fraktur.
