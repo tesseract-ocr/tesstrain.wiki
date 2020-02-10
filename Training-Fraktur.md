@@ -2,17 +2,17 @@
 
 Tesseract comes with several models which are specialized for Fraktur texts.
 
-- [dan_frak](https://github.com/tesseract-ocr/tessdata/blob/master/dan_frak.traineddata)
-- [deu_frak](https://github.com/tesseract-ocr/tessdata/blob/master/deu_frak.traineddata)
-- [slk_frak](https://github.com/tesseract-ocr/tessdata/blob/master/slk_frak.traineddata)
-- [frk](https://github.com/tesseract-ocr/tessdata/blob/master/frk.traineddata)
+- [dan_frak](https://github.com/tesseract-ocr/tessdata/blob/master/dan_frak.traineddata) (Danish Fraktur)
+- [deu_frak](https://github.com/tesseract-ocr/tessdata/blob/master/deu_frak.traineddata) (German Fraktur)
+- [slk_frak](https://github.com/tesseract-ocr/tessdata/blob/master/slk_frak.traineddata) (Slovakian Fraktur)
+- [frk](https://github.com/tesseract-ocr/tessdata/blob/master/frk.traineddata) (German Fraktur)
 - [script/Fraktur](https://github.com/tesseract-ocr/tessdata/blob/master/script/Fraktur.traineddata)
 
 Those models also support historic and modern Antiqua scripts.
 
 Some other models are primarly made for modern Antiqua scripts, but have a very limited ability to recognize Fraktur and historic Antiqua, too.
 
-- [lat](https://github.com/tesseract-ocr/tessdata/blob/master/lat.traineddata)
+- [deu](https://github.com/tesseract-ocr/tessdata/blob/master/deu.traineddata) (German)
 - [script/Latin](https://github.com/tesseract-ocr/tessdata/blob/master/script/Latin.traineddata)
 
 Neither of the above models is really good as a general model for Fraktur and historic Antiqua texts because each of them has specific problems.
