@@ -2,7 +2,7 @@
 
 ## About the data set
 
-Austrian Newspapers is a ground truth data set created with Transkribus from Austrian newspapers by the Austrian National Library (Österreichische Nationalbibliothek). See this publication for details:
+Austrian Newspapers is a ground truth data set created with [Transkribus](https://transkribus.eu/) from Austrian newspapers by the [Library Labs](https://labs.onb.ac.at/) of the Austrian National Library ([Österreichische Nationalbibliothek](https://www.onb.ac.at/)). See this publication for details:
 
 Günter Mühlberger, & Günter Hackl. (2019). NewsEye / READ OCR training dataset from Austrian Newspapers (19th C.) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3387369
 
