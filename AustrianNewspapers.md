@@ -125,3 +125,7 @@ Here are more examples:
     @@ -1 +1 @@
     -die Versammlung im Strandschloffe unangenehm gewesen ist.
     +die Versammlung im Strandschlosse unangenehm gewesen ist.
+
+## Training results
+
+The [latest Tesseract models](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ONB/) were trained from the [enhanced ONB ground truth dataset](https://github.com/UB-Mannheim/AustrianNewspapers).
