@@ -8,6 +8,8 @@ Günter Mühlberger, & Günter Hackl. (2019). NewsEye / READ OCR training datase
 
 The transcription uses level 1 according to the [OCR-D transcription guidelines](https://ocr-d.github.io/gt//trans_documentation/transkription.html) (German).
 
+The dataset is also available on https://github.com/UB-Mannheim/AustrianNewspapers with some fixes and enhancements which upgrade the transcription to level 2.
+
 ## Preparing the data for training
 
 The files needed for training with `tesstrain` can be extracted from the data set with `page2img.py` which is part of [OCR-D/format-converters](https://github.com/OCR-D/format-converters). The current code needs a [patch](https://github.com/OCR-D/format-converters/pull/12/files) for PAGE files from Transkribus like those in the data set.
