@@ -281,6 +281,14 @@ dta uses `—` extensively as separator, for example at line endings. Others use
 
 The ground truth texts of GT4HistOCR are partially harmonized, for example all `I` were replaced by `J`. Are we sure that is required for OCR of Fraktur texts? It might be bad for those parts which use Antiqua letters where `I` and `J` are clearly distinct, and it is also unwanted for Roman numerals. Maybe this should be reverted.
 
+### Missing characters
+
+The following characters are used by [[AustrianNewspapers]], but missing in the GT4HistOCR dataset:
+
+`# % + ~ ± ´ ˙ • … ∆ ═ □ ● ⅓ ⅕ ⅛ ⅜ ⅚ ⅝ ⅞ ʞ ɔ Š ž Ž`
+
+At least the first few are relevant for a good general model.
+
 ## Questions
 
 ### License
