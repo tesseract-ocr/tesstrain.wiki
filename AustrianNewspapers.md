@@ -37,9 +37,6 @@ The files needed for training with `tesstrain` can be extracted from the data se
       cd ..
     done
 
-    # Remove unneeded files.
-    find TrainingSet_ONB_Newseye_GT_M1+ ValidationSet_ONB_Newseye_GT_M1+ -name "*line*" | xargs rm
-
     # Fix names of text files.
     for txt in $(find * -name "*.txt"); do mv -v $txt ${txt/.txt/.gt.txt}; done
 
