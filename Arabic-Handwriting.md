@@ -13,9 +13,18 @@ That transcriptions can also be used to train Tesseract.
 
 ## Data preparation
 
+Create a new directory and run the following commands to prepare the data for the training process.
+
     # Get the data.
     curl -L https://bl.oar.bl.uk/fail_uploads/download_file?fileset_id=e03280ef-5a75-4193-a8b5-1265f295e5cf >RASM2019_part_1.zip
     curl -L https://bl.oar.bl.uk/fail_uploads/download_file?fileset_id=907b2e2a-3f23-49b8-8eef-f073c8bb97ab >RASM2019_part_2.zip
+
+    # Extract the data. Use 7za instead of unzip because there is an error in RASM2019_part_2.zip.
+    7za x RASM2019_part_1.zip
+    7za x RASM2019_part_2.zip
+    mkdir -p IMG PAGE
+    mv *.tif IMG
+    mv *.xml PAGE
 
     # Remove spaces in filenames (workaround because currently not fully supported by OCR-D).
     for i in IMG/* PAGE/*; do mv -v "$i" "${i/ /}"; done
