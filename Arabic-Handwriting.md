@@ -25,16 +25,23 @@ That transcriptions can also be used to train Tesseract.
     perl -pi -e 's/(filename=.*) (.*tif)/$1$2/' PAGE/*
     perl -pi -e 's/(filename=.*) (.*tif)/$1$2/' PAGE/*
 
+    # Fix path for images for further processing.
     perl -pi -e 's/imageFilename="/imageFilename="IMG\//' PAGE/*
 
-    # Remove non existing alternative image filenames from PAGE files.
+    # Remove alternative image filenames which are not available from PAGE files.
     perl -pi -e 's/.*AlternativeImage.*//' PAGE/*
 
+    # Create OCR-D workspace and add images and PAGE files.
     ocrd workspace init
     for i in IMG/*; do base=$(basename "$i" .tif); ocrd workspace add "$i" -G IMG -i "${base}_img" -g "$base" -m image/tiff; done
     for i in PAGE/*; do base=$(basename "$i" .xml); ocrd workspace add "$i" -G PAGE -i "${base}_page" -g "$base" -m application/vnd.prima.page+xml; done
 
+    # Binarize and denoise images.
     ocrd-olena-binarize -I PAGE -O WOLF,WOLF-IMG -m mets.xml -p <(echo '{"impl":"wolf"}')
     ocrd-cis-ocropy-denoise -I WOLF -O DENOISE,DENOISE-IMG -m mets.xml -p '{"level-of-operation": "line"}'
 
+    # Extract the line images.
     ocrd-segment-extract-lines -I DENOISE -O LINES -m mets.xml
+
+    # Remove empty texts (files contain only a line feed) which cannot be used for training.
+    rm -v $(find LINES -size 1c)
