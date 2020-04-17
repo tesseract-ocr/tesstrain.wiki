@@ -15,6 +15,9 @@ That transcriptions can also be used to train Tesseract.
 
 Create a new directory and run the following commands to prepare the data for the training process.
 
+    mkdir -p ~/ArabicHandwriting
+    cd ~/ArabicHandwriting
+
     # Get the data.
     curl -L https://bl.oar.bl.uk/fail_uploads/download_file?fileset_id=e03280ef-5a75-4193-a8b5-1265f295e5cf >RASM2019_part_1.zip
     curl -L https://bl.oar.bl.uk/fail_uploads/download_file?fileset_id=907b2e2a-3f23-49b8-8eef-f073c8bb97ab >RASM2019_part_2.zip
@@ -54,3 +57,15 @@ Create a new directory and run the following commands to prepare the data for th
 
     # Remove empty texts (files contain only a line feed) which cannot be used for training.
     rm -v $(find LINES -size 1c)
+
+## Training
+
+Here training is started with the existing Tesseract model script/Arabic.traineddata.
+
+    # Create box files needed for Tesseract training.
+    for t in ~/ArabicHandwriting/GT/LINES/*.txt; do test -f ${t/gt.txt/box} || (echo $t && ./generate_wordstr_box.py -i ${t/gt.txt/bin.png} -t $t -r >${t/gt.txt/box}); done 
+
+    nohup make LANG_TYPE=RTL MODEL_NAME=ArabicHandwritingOCRD GROUND_TRUTH_DIR=/home/stweil/src/ArabicHandwriting/GT/LINES PSM=13 START_MODEL=Arabic TESSDATA=/home/stweil/src/github/OCR-D/venv-20200408/share/tessdata EPOCHS=20 lists >>data/ArabicHandwritingOCRD.log
+    nohup make LANG_TYPE=RTL MODEL_NAME=ArabicHandwritingOCRD GROUND_TRUTH_DIR=/home/stweil/src/ArabicHandwriting/GT/LINES PSM=13 START_MODEL=Arabic TESSDATA=/home/stweil/src/github/OCR-D/venv-20200408/share/tessdata EPOCHS=20 training >>data/ArabicHandwritingOCRD.log
+
+After one epoch, the CER is at about 46 %. With sufficient training, the CER falls below 8 %.
