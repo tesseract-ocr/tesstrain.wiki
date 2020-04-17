@@ -1,8 +1,21 @@
 This is work in progress, so please be patient.
 
+## Introduction
+
 The British Library provides [free transcriptions of Arabic handwritten text](https://www.bl.uk/projects/arabic-htr). They already have run [trainings with Transkribus](https://blogs.bl.uk/digital-scholarship/2020/01/using-transkribus-for-arabic-handwritten-text-recognition.html).
 
 That transcriptions can also be used to train Tesseract.
+
+## Reference
+
+* Ground Truth transcriptions for training OCR of historical Arabic handwritten texts. Adi Keinan-Schoonbaert; British Library, 2019; https://doi.org/10.23636/1135
+* Arabische Handschriften & Automatische Texterkennung. Viola Voß; 2020; https://www.ulb.uni-muenster.de/fachblog/archiv/2155
+
+## Data preparation
+
+    # Get the data.
+    curl -L https://bl.oar.bl.uk/fail_uploads/download_file?fileset_id=e03280ef-5a75-4193-a8b5-1265f295e5cf >RASM2019_part_1.zip
+    curl -L https://bl.oar.bl.uk/fail_uploads/download_file?fileset_id=907b2e2a-3f23-49b8-8eef-f073c8bb97ab >RASM2019_part_2.zip
 
     # Remove spaces in filenames (workaround because currently not fully supported by OCR-D).
     for i in IMG/* PAGE/*; do mv -v "$i" "${i/ /}"; done
