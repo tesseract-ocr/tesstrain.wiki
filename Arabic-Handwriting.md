@@ -75,3 +75,28 @@ After one epoch (2351 iterations), the CER is at about 46 %. With sufficient tra
 ## Results
 
 Best and fast Tesseract models which were trained using the steps above are available from https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ArabicHandwritingOCRD/.
+
+## Open Questions
+
+The achieved CER for other Arabic handwritings still has to be measured.
+
+The Tesseract training shows lots of encoding and other problems with a rather large skip ratio of more than 8 %. Here a typical example:
+
+    At iteration 139783/462420/506586, Mean rms=0.254%, delta=0.043%, char train=4.88%, word train=21.6%, skip ratio=8.7%,  wrote checkpoint.
+
+    Compute CTC targets failed!
+    Compute CTC targets failed!
+    Compute CTC targets failed!
+    Encoding of string failed! Failure bytes: ef bf bd
+    Can't encode transcription: 'امهرد نوسمخو ةيام نكي ىش ىلع ةموسقم امهرد رشع ةسمخ ىف مث نيمهردو ىش�' in language ''
+    Compute CTC targets failed!
+    Compute CTC targets failed!
+    Compute CTC targets failed!
+    Compute CTC targets failed!
+    Image too small to scale!! (2x48 vs min width of 3)
+    Line cannot be recognized!!
+    Image not trainable
+    Encoding of string failed! Failure bytes: ef bf bd 20 d8 a8 d9 88 d8 aa d9 83 d9 85 d9 84 d8 a7 20 d8 a7 d8 b0 d9 87
+    Can't encode transcription: 'اٰمو اهعيابط ناٰيب يف ثلاثلا بابلا � بوتكملا اذه' in language ''
+    At iteration 139783/462520/506696, Mean rms=0.252%, delta=0.04%, char train=4.764%, word train=21.182%, skip ratio=9.5%,  wrote checkpoint.
+ 
