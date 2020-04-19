@@ -78,7 +78,15 @@ Best and fast Tesseract models which were trained using the steps above are avai
 
 ## Open Questions
 
+### How good are the new Tesseract models?
+
 The achieved CER for other Arabic handwritings still has to be measured.
+
+### Unusable ground truth
+
+The ground truth texts seem to mark text which could not be read by the human transcriber using `[؟]`. Example: `[؟؟؟]صْنَاف[؟]`. Ground truth lines with those marks are neither usable for the training nor for the validation. Therefore all current training has to be repeated.
+
+### Encoding and other training errors
 
 The Tesseract training shows lots of encoding and other problems with a rather large skip ratio of more than 8 %. Here a typical example:
 
