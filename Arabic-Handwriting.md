@@ -84,7 +84,9 @@ The achieved CER for other Arabic handwritings still has to be measured.
 
 ### Unusable ground truth
 
-The ground truth texts seem to mark text which could not be read by the human transcriber using `[؟]`. Example: `[؟؟؟]صْنَاف[؟]`. Ground truth lines with those marks are neither usable for the training nor for the validation. Therefore all current training has to be repeated.
+The ground truth texts seem to mark text which could not be read by the human transcriber using patterns like `[؟]`, `؟؟؟` and maybe others with `[]`. Example: `[؟؟؟]صْنَاف[؟]`. About 35 ground truth lines with such marks are neither usable for the training nor for the validation. Therefore all current training has to be repeated.
+
+Some text (especially in the left and right side margins) is not written horizontally but vertically, either from top to bottom or from bottom to top. The PAGE data does not indicate that (it should have added the text orientation), so the image is extracted as it is instead of rotating it by +90° or -90°. Such images are unusable for the training. A first estimate is that this affects at least 75 line images.
 
 ### Encoding and other training errors
 
