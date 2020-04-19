@@ -58,6 +58,14 @@ Create a new directory and run the following commands to prepare the data for th
     # Remove empty texts (files contain only a line feed) which cannot be used for training.
     rm -v $(find LINES -size 1c)
 
+    # Remove lines with missing transcriptions.
+    rm -v $(fgrep -l ؟ LINES/*txt)
+    rm -v $(fgrep -l '[' LINES/*txt)
+
+    # Remove images which were written from top to bottom or from bottom to top.
+    # The heuristics here assumes that such images have a 3 digit width and a 4 digit height.
+    rm -v $(file *png|grep ", ... x ....,"|sed s/:.*//)
+
 ## Training
 
 Here training is started with the existing Tesseract model script/Arabic.traineddata.
