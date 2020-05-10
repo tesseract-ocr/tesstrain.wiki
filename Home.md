@@ -10,6 +10,7 @@ Training from synthetic images is supported by training scripts (Shell, Python) 
 ### Examples
 
 * Training Fraktur with [Austrian Newspapers](AustrianNewspapers)
+* Training Fraktur with [Neue Zürcher Zeitung](NZZ)
 * Training Fraktur with [GT4HistOCR](GT4HistOCR)
 * Training Fraktur and Handwriting with [German primers](Fibeln)
 * Training [Arabic Handwriting](Arabic-Handwriting)
