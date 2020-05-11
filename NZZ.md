@@ -208,7 +208,9 @@ Current CER: 2.852 %, CPU time: 15:43 h
 
 ### Intermediate results
 
-An intermediate model `nzz-64_2.852_48798_92600.traineddata` achieves CER 95.48 % on the evaluation set of 17 pages. The confusion list shows that there are some likely transcription errors in the ground truth data. These will be fixed using `GTCheck` before we try the next iteration.
+#### nzz-64_2.852_48798_92600
+
+An intermediate model `nzz-64_2.852_48798_92600.traineddata` achieves a character accuracy of 95.48 % on the evaluation set of 17 pages. The confusion list shows that there are some likely transcription errors in the ground truth data. These will be fixed using `GTCheck` before we try the next iteration.
 
     UNLV-ISRI OCR Accuracy Report Version 5.1
     -----------------------------------------
@@ -272,3 +274,70 @@ An intermediate model `nzz-64_2.852_48798_92600.traineddata` achieves CER 95.48 
           26        0   {}-{8}
           26        0   {}-{e}
           25        0   {d}-{b}
+
+#### nzz-new_1.115_131575_404000
+
+A newer model `nzz-new_1.115_131575_404000` results in an even higher character accuracy of 97.55 %.
+The OCR for the evaluation set was produced like this:
+
+    model=nzz-new_1.115_131575_404000
+    for i in $(for xml in $(cat ../../../test-set-filenames.txt); do p=${xml/.xml/}; ls *$p*.png; done); do
+      echo $i;
+      tesseract $i $model/${i/.png/} -l nzz-new_1.115_131575_404000 --psm 13 -c page_separator=;
+    done
+
+Here is the result:
+
+    UNLV-ISRI OCR Accuracy Report Version 5.1
+    -----------------------------------------
+      207870   Characters
+        5090   Errors
+       97.55%  Accuracy
+
+           0   Reject Characters
+           0   Suspect Markers
+           0   False Marks
+        0.00%  Characters Marked
+       97.55%  Accuracy After Correction
+
+         Ins    Subst      Del   Errors
+           0        0        0        0   Marked
+        1530     2977      583     5090   Unmarked
+        1530     2977      583     5090   Total
+
+       Count   Missed   %Right
+       26448      270    98.98   ASCII Spacing Characters
+        6038      339    94.39   ASCII Special Symbols
+        2234       95    95.75   ASCII Digits
+        9991      333    96.67   ASCII Uppercase Letters
+      163159     3470    97.87   ASCII Lowercase Letters
+      207870     4507    97.83   Total
+
+      Errors   Marked   Correct-Generated
+          61        0   {,}-{}
+          54        0   { }-{}
+          46        0   {auch mit äußersten, kata...}-{W}
+          45        0   {isch schöner Motive. Die...}-{}
+          39        0   {.}-{}
+          37        0   {h}-{b}
+          34        0   {}-{,}
+          32        0   {n (von Staaten, Kirchen,...}-{1}
+          32        0   {u}-{n}
+          29        0   {b}-{h}
+          29        0   {i}-{}
+          28        0   {Poren durchschlüpfen, de...}-{}
+          27        0   {s}-{f}
+          25        0   {-}-{¬}
+          25        0   {us entspricht vergleichs...}-{.}
+          23        0   {}-{.}
+          22        0   {lichem. Hierher gehöre}-{n}
+          22        0   {r}-{n}
+          22        0   {urchmesser viel gerin¬}-{}
+          21        0   {s}-{}
+          20        0   {a}-{g}
+          20        0   {}-{n}
+          20        0   {}-{s}
+          19        0   { Miscellaneen, Bio¬}-{}
+          19        0   {e Notizen, die sich}-{}
+          19        0   {e}-{}
+          19        0   {t}-{i}
