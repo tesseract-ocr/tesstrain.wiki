@@ -341,3 +341,6 @@ Here is the result:
           19        0   {e Notizen, die sich}-{}
           19        0   {e}-{}
           19        0   {t}-{i}
+
+Using a different evaluation with [Text Eval from PRImA Research](https://www.primaresearch.org/tools/PerformanceEvaluation) which does a bag-of-word compare shows a character accuracy of 98.1 %
+and a word accuracy of 94.1 %.
