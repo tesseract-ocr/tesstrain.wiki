@@ -191,7 +191,7 @@ Current CER: 1.384 %, CPU time: 28:33 h
 
 ### Training set 2
 
-10 pages (same as in original test) were used for evaluation.
+17 pages (same as in original test) were used for evaluation.
 The code for `lstmtrain` was modified to allow line images with a width of up to 4096 px.
 Training is running for 10 epochs with the default network specification and
 an alternate specification which scales to 64 px height.
@@ -208,7 +208,7 @@ Current CER: 2.852 %, CPU time: 15:43 h
 
 ### Intermediate results
 
-An intermediate model `nzz-64_2.852_48798_92600.traineddata` achieves CER 95.48 % on the evaluation set of 10 pages. The confusion list shows that there are some likely transcription errors in the ground truth data. These will be fixed using `GTCheck` before we try the next iteration.
+An intermediate model `nzz-64_2.852_48798_92600.traineddata` achieves CER 95.48 % on the evaluation set of 17 pages. The confusion list shows that there are some likely transcription errors in the ground truth data. These will be fixed using `GTCheck` before we try the next iteration.
 
     UNLV-ISRI OCR Accuracy Report Version 5.1
     -----------------------------------------
