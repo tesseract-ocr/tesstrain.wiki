@@ -23,8 +23,8 @@ an alternate specification which scales to 64 px height.
 
     make -r MODEL_NAME=nzz-ref GROUND_TRUTH_DIR=NZZ_groundtruth/gt MAX_ITERATIONS=387780 training
 
-Current CER: 1.889 %, CPU time: 15:27 h
+Current CER: 1.379 %, CPU time: 26:09 h
 
     make -r MODEL_NAME=nzz-64 GROUND_TRUTH_DIR=NZZ_groundtruth/gt MAX_ITERATIONS=387780 NET_SPEC="[1,64,0,1 Ct3,3,16 Mp3,3 Lfys48 Lfx96 Lrx96 Lfx256 O1c148]" training
 
-Current CER: 8.768 %, CPU time: 2:38 h
+Current CER: 2.852 %, CPU time: 15:43 h
