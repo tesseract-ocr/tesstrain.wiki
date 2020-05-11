@@ -2,6 +2,181 @@
 
 See https://github.com/impresso/NZZ-black-letter-ground-truth.
 
+## Data set
+
+The ground truth text contains many glyphs which occur less than 10 times, 17 of them even only once. Training of those characters won't work well or not at all if they only occur in the evaluation set.
+
+        Analyse-Report Version 0.1
+        Input: [PosixPath('NZZ-black-letter-ground-truth/xml/NZZ_groundtruth/gt')]
+        
+    ------------------------------------------------------------
+
+        Statistics combined
+        
+                261143 : ASCII Spacing Symbols
+                 18436 : ASCII Digits
+               1681630 : ASCII Letters
+               1584996 : ASCII Lowercase Letters
+                 96634 : ASCII Uppercase Letters
+                 58251 : Punctuation & Symbols
+               2029283 : Total Glyphes
+        
+    ------------------------------------------------------------
+
+        {'Overall unicode character statistics'}
+        
+            character
+            ---------
+                            278275  {e} LATIN SMALL LETTER E
+                            261143  { } SPACE
+                            171401  {n} LATIN SMALL LETTER N
+                            126325  {i} LATIN SMALL LETTER I
+                            122983  {r} LATIN SMALL LETTER R
+                             96211  {t} LATIN SMALL LETTER T
+                             93176  {s} LATIN SMALL LETTER S
+                             84502  {a} LATIN SMALL LETTER A
+                             79678  {d} LATIN SMALL LETTER D
+                             72574  {h} LATIN SMALL LETTER H
+                             62064  {u} LATIN SMALL LETTER U
+                             58013  {l} LATIN SMALL LETTER L
+                             50688  {g} LATIN SMALL LETTER G
+                             47243  {c} LATIN SMALL LETTER C
+                             41059  {o} LATIN SMALL LETTER O
+                             35108  {m} LATIN SMALL LETTER M
+                             27061  {b} LATIN SMALL LETTER B
+                             23589  {f} LATIN SMALL LETTER F
+                             22609  {,} COMMA
+                             22544  {.} FULL STOP
+                             21081  {w} LATIN SMALL LETTER W
+                             18877  {z} LATIN SMALL LETTER Z
+                             16450  {k} LATIN SMALL LETTER K
+                             12154  {v} LATIN SMALL LETTER V
+                             11833  {ü} LATIN SMALL LETTER U WITH DIAERESIS
+                              9684  {¬} NOT SIGN
+                              9519  {ä} LATIN SMALL LETTER A WITH DIAERESIS
+                              9273  {p} LATIN SMALL LETTER P
+                              9011  {S} LATIN CAPITAL LETTER S
+                              7801  {A} LATIN CAPITAL LETTER A
+                              6999  {B} LATIN CAPITAL LETTER B
+                              6886  {ß} LATIN SMALL LETTER SHARP S
+                              6532  {D} LATIN CAPITAL LETTER D
+                              5521  {G} LATIN CAPITAL LETTER G
+                              5109  {M} LATIN CAPITAL LETTER M
+                              5053  {F} LATIN CAPITAL LETTER F
+                              5019  {E} LATIN CAPITAL LETTER E
+                              4857  {K} LATIN CAPITAL LETTER K
+                              4455  {ö} LATIN SMALL LETTER O WITH DIAERESIS
+                              4191  {V} LATIN CAPITAL LETTER V
+                              4098  {R} LATIN CAPITAL LETTER R
+                              4069  {P} LATIN CAPITAL LETTER P
+                              3985  {W} LATIN CAPITAL LETTER W
+                              3730  {1} DIGIT ONE
+                              3486  {H} LATIN CAPITAL LETTER H
+                              3469  {0} DIGIT ZERO
+                              3455  {Z} LATIN CAPITAL LETTER Z
+                              2953  {L} LATIN CAPITAL LETTER L
+                              2779  {N} LATIN CAPITAL LETTER N
+                              2729  {T} LATIN CAPITAL LETTER T
+                              2532  {I} LATIN CAPITAL LETTER I
+                              2193  {„} DOUBLE LOW-9 QUOTATION MARK
+                              2172  {U} LATIN CAPITAL LETTER U
+                              2135  {2} DIGIT TWO
+                              1896  {j} LATIN SMALL LETTER J
+                              1822  {5} DIGIT FIVE
+                              1688  {-} HYPHEN-MINUS
+                              1666  {J} LATIN CAPITAL LETTER J
+                              1529  {8} DIGIT EIGHT
+                              1510  {"} QUOTATION MARK
+                              1453  {O} LATIN CAPITAL LETTER O
+                              1438  {y} LATIN SMALL LETTER Y
+                              1357  {3} DIGIT THREE
+                              1333  {—} EM DASH
+                              1320  {:} COLON
+                              1273  {)} RIGHT PARENTHESIS
+                              1256  {4} DIGIT FOUR
+                              1246  {6} DIGIT SIX
+                              1240  {;} SEMICOLON
+                              1128  {(} LEFT PARENTHESIS
+                              1007  {C} LATIN CAPITAL LETTER C
+                               997  {9} DIGIT NINE
+                               895  {7} DIGIT SEVEN
+                               687  {x} LATIN SMALL LETTER X
+                               400  {!} EXCLAMATION MARK
+                               363  {?} QUESTION MARK
+                               321  {'} APOSTROPHE
+                               235  {q} LATIN SMALL LETTER Q
+                               166  {é} LATIN SMALL LETTER E WITH ACUTE
+                                93  {*} ASTERISK
+                                90  {Q} LATIN CAPITAL LETTER Q
+                                59  {/} SOLIDUS
+                                47  {½} VULGAR FRACTION ONE HALF
+                                45  {à} LATIN SMALL LETTER A WITH GRAVE
+                                34  {&} AMPERSAND
+                                34  {Y} LATIN CAPITAL LETTER Y
+                                26  {’} RIGHT SINGLE QUOTATION MARK
+                                25  {§} SECTION SIGN
+                                25  {X} LATIN CAPITAL LETTER X
+                                22  {“} LEFT DOUBLE QUOTATION MARK
+                                22  {è} LATIN SMALL LETTER E WITH GRAVE
+                               20  {%} PERCENT SIGN
+                                14  {=} EQUALS SIGN
+                                 8  {<} LESS-THAN SIGN
+                                 8  {”} RIGHT DOUBLE QUOTATION MARK
+                                 8  {­} SOFT HYPHEN
+                                 7  {»} RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK
+                                 7  {Δ} GREEK CAPITAL LETTER DELTA
+                                 7  {♂} MALE SIGN
+                                 6  {>} GREATER-THAN SIGN
+                                 6  {Ä} LATIN CAPITAL LETTER A WITH DIAERESIS
+                                 6  {ë} LATIN SMALL LETTER E WITH DIAERESIS
+                                 6  {″} DOUBLE PRIME
+                                 5  {ç} LATIN SMALL LETTER C WITH CEDILLA
+                                 5  {+} PLUS SIGN
+                                 4  {⁕} FLOWER PUNCTUATION MARK
+                                 4  {□} WHITE SQUARE
+                                 4  {ô} LATIN SMALL LETTER O WITH CIRCUMFLEX
+                                 4  {°} DEGREE SIGN
+                                 4  {ó} LATIN SMALL LETTER O WITH ACUTE
+                                 3  {ù} LATIN SMALL LETTER U WITH GRAVE
+                                 3  {‟} DOUBLE HIGH-REVERSED-9 QUOTATION MARK
+                                 3  {«} LEFT-POINTING DOUBLE ANGLE QUOTATION MARK
+                                 3  {•} BULLET
+                                 3  {ê} LATIN SMALL LETTER E WITH CIRCUMFLEX
+                                 3  {[} LEFT SQUARE BRACKET
+                                 3  {]} RIGHT SQUARE BRACKET
+                                 3  {‧} HYPHENATION POINT
+                                 3  {♀} FEMALE SIGN
+                                 2  {ψ} GREEK SMALL LETTER PSI
+                                 2  {⅓} VULGAR FRACTION ONE THIRD
+                                 2  {△} WHITE UP-POINTING TRIANGLE
+                                 2  {♱} EAST SYRIAC CROSS
+                                 2  {¼} VULGAR FRACTION ONE QUARTER
+                                 2  {ϯ} COPTIC SMALL LETTER DEI
+                                 2  {–} EN DASH
+                                 2  {♎} LIBRA
+                                 2  {¾} VULGAR FRACTION THREE QUARTERS
+                                 2  {^} CIRCUMFLEX ACCENT
+                                 2  {‚} SINGLE LOW-9 QUOTATION MARK
+                                 1  {î} LATIN SMALL LETTER I WITH CIRCUMFLEX
+                                 1  {⅐} VULGAR FRACTION ONE SEVENTH
+                                 1  {á} LATIN SMALL LETTER A WITH ACUTE
+                                 1  {Ω} GREEK CAPITAL LETTER OMEGA
+                                 1  {Ü} LATIN CAPITAL LETTER U WITH DIAERESIS
+                                 1  {â} LATIN SMALL LETTER A WITH CIRCUMFLEX
+                                 1  {⅔} VULGAR FRACTION TWO THIRDS
+                                 1  {♉} TAURUS
+                                 1  {#} NUMBER SIGN
+                                 1  {✝} LATIN CROSS
+                                 1  {÷} DIVISION SIGN
+                                 1  {†} DAGGER
+                                 1  {‰} PER MILLE SIGN
+                                 1  {ñ} LATIN SMALL LETTER N WITH TILDE
+                                 1  {Ƨ} LATIN CAPITAL LETTER TONE TWO
+                                 1  {♋} CANCER
+                                 1  {¹} SUPERSCRIPT ONE
+        
+    ------------------------------------------------------------ 
+
 ## Trainings
 
 ### Training set 1
@@ -20,6 +195,8 @@ Current CER: 1.384 %, CPU time: 28:33 h
 The code for `lstmtrain` was modified to allow line images with a width of up to 4096 px.
 Training is running for 10 epochs with the default network specification and
 an alternate specification which scales to 64 px height.
+Scaling to 64 px height also results in wider images,
+so the new limit of 4096 px is still too small, resulting in skipped lines.
 
     make -r MODEL_NAME=nzz-ref GROUND_TRUTH_DIR=NZZ_groundtruth/gt MAX_ITERATIONS=387780 training
 
