@@ -4,6 +4,15 @@ See https://github.com/impresso/NZZ-black-letter-ground-truth.
 
 ## Data set
 
+The transcription does not use the long s (so it roughly corresponds to OCR-D level 1) and has some special rules.
+
+It is based on OCR results (ABBYY Finereader) which were fixed manually.
+Not each OCR artifact was fixed, so there is a certain number of transcription errors.
+
+Line endings are encoded as `¬`, but `-` and `-¬` can also be found.
+Whitespace is used inconsistently: there exist lines with leading or trailing space.
+Sequences of more than one space are also very common.
+
 The ground truth text contains many glyphs which occur less than 10 times, 17 of them even only once. Training of those characters won't work well or not at all if they only occur in the evaluation set.
 
         Analyse-Report Version 0.1
