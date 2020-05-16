@@ -353,3 +353,5 @@ Here is the result:
 
 Using a different evaluation with [Text Eval from PRImA Research](https://www.primaresearch.org/tools/PerformanceEvaluation) which does a bag-of-word compare shows a character accuracy of 98.1 %
 and a word accuracy of 94.1 %.
+
+The currently best bag-of-words F1-measure has a mean value of 0.926 with a standard deviation of 0.062.
