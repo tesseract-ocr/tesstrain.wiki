@@ -355,3 +355,11 @@ Using a different evaluation with [Text Eval from PRImA Research](https://www.pr
 and a word accuracy of 94.1 %.
 
 The currently best bag-of-words F1-measure has a mean value of 0.926 with a standard deviation of 0.062.
+
+### nzz-36_0.37_249849_1294100
+
+wordCountFMeasure 0.930523232890304 ± 0.0751233788950039
+
+### nzz-64_0.781_197743_751200
+
+wordCountFMeasure 0.936328899143037 ± 0.05966589199092726
