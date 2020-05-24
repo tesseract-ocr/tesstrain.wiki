@@ -127,7 +127,7 @@ The ground truth text contains many glyphs which occur less than 10 times, 17 of
                                 25  {X} LATIN CAPITAL LETTER X
                                 22  {“} LEFT DOUBLE QUOTATION MARK
                                 22  {è} LATIN SMALL LETTER E WITH GRAVE
-                               20  {%} PERCENT SIGN
+                                20  {%} PERCENT SIGN
                                 14  {=} EQUALS SIGN
                                  8  {<} LESS-THAN SIGN
                                  8  {”} RIGHT DOUBLE QUOTATION MARK
@@ -356,10 +356,16 @@ and a word accuracy of 94.1 %.
 
 The currently best bag-of-words F1-measure has a mean value of 0.926 with a standard deviation of 0.062.
 
-### nzz-36_0.37_249849_1294100
+### Latest results
+
+#### nzz-36_0.37_249849_1294100
+
+Training needed about 160 h CPU time.
 
 wordCountFMeasure 0.930523232890304 ± 0.0751233788950039
 
-### nzz-64_0.781_197743_751200
+#### nzz-64_0.781_197743_751200
+
+Training needed about 160 h CPU time.
 
 wordCountFMeasure 0.936328899143037 ± 0.05966589199092726
