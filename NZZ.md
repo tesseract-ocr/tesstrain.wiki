@@ -369,3 +369,9 @@ wordCountFMeasure 0.930523232890304 ± 0.0751233788950039
 Training needed about 160 h CPU time.
 
 wordCountFMeasure 0.936328899143037 ± 0.05966589199092726
+
+#### nzz-64_0.591_233126_1008500
+
+Training needed about 250 h CPU time.
+
+wordCountFMeasure 0.9369579509758102 ± 0.05511434574259581
