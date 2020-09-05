@@ -291,6 +291,10 @@ At least the first few are relevant for a good general model.
 
 ## Questions
 
+## Examples
+
+https://dfg-viewer.de/show?tx_dlf[id]=https%3A%2F%2Fdigi.bib.uni-mannheim.de%2Ffileadmin%2Fdigi%2F1688775706%2Ftess.xml
+
 ### License
 
 GT4HistOCR was published using CC-BY 4.0 (see [paper](https://arxiv.org/ftp/arxiv/papers/1809/1809.05501.pdf)) or CC-BY-SA 4.0 (see [README](https://zenodo.org/record/1344132/files/README)). It is unclear what this implies for any OCR model which was trained using that data set or for text which was recognized using such models.
