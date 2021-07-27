@@ -1,7 +1,7 @@
 # Training Fraktur from GT4HistOCR
 
 This is an intermediate report on training for Fraktur which was done at [Mannheim University Library](https://www.bib.uni-mannheim.de/) ([@UB-Mannheim](https://github.com/UB-Mannheim/)).
-It is still unfinished, so new results will be added in the future. See [the latest results (2020-02-15)](#other-training).
+See [the latest results from 2020-02-15](#other-training). More training with additional ground truth data was done in 2021, see [frak2021](#frak2021).
 
 ## What is GT4HistOCR?
 
@@ -181,6 +181,15 @@ Current best CER: 0.521 % at iteration 503468 (12000 hours CPU time)
 Current best CER: 0.312 % at iteration 450937 (13000 hours CPU time).
 
 This is the best CER achieved so far.
+
+## frak2021
+
+A new model `frak2021` was trained in 2021 based on ground truth from [Fibeln](https://github.com/UB-Mannheim/Fibeln) and
+updated versions of [GT4HistOCR](https://code.bib.uni-mannheim.de/ocr-d/GT4HistOCR) and
+[AustrianNewspapers](https://github.com/UB-Mannheim/AustrianNewspapers).
+
+That new model also uses a smaller neural network, so OCR is faster.
+Trained model files are currently available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/.
 
 ## OCR results
 
