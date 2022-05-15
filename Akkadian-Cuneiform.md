@@ -171,6 +171,6 @@ The training lasts ~1.5 days with supplied training text and 4 fonts. The result
 
 ## Results
 
-The `.zip` archive wih models for legacy Tesseract and LSTM-based Tesseract both in _best_ and in _fast_ variant is available [here](https://github.com/tesseract-ocr/langdata/pull/150#issuecomment-885940792). All models within this archive were trained with 9 fonts.
+The `.zip` archive with models for legacy Tesseract and LSTM-based Tesseract both in _best_ and in _fast_ variant is available [here](https://github.com/tesseract-ocr/langdata/pull/150#issuecomment-885940792). All models within this archive were trained with 9 fonts.
 
 The models for LSTM-based Tesseract with 4 fonts are available [here](https://github.com/Shreeshrii/tesstrain-akk#traineddata-files).
