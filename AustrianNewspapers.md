@@ -12,7 +12,7 @@ The dataset is also available on https://github.com/UB-Mannheim/AustrianNewspape
 
 ## Preparing the data for training
 
-The files needed for training with `tesstrain` can be extracted from the data set with `page2img.py` which is part of [OCR-D/format-converters](https://github.com/OCR-D/format-converters). The current code needs a [patch](https://github.com/OCR-D/format-converters/pull/12/files) for PAGE files from Transkribus like those in the data set.
+The files needed for training with `tesstrain` can be extracted from the data set with `page2img.py` which is part of [OCR-D/format-converters](https://github.com/OCR-D/format-converters).
 
     # Get the data set.
     wget https://zenodo.org/record/3387369/files/TrainingSet_ONB_Newseye_GT_M1+.zip
@@ -32,7 +32,7 @@ The files needed for training with `tesstrain` can be extracted from the data se
         dir=gt/$(basename $xml .xml)
         echo $xml
         mkdir -p $dir
-        python PATH/format-converters/page2img.py --text --out-dir $dir --page-version 2013-07-15 $xml
+        python3 PATH/format-converters/page2img.py --text --out-dir $dir --page-version 2013-07-15 $xml
       done
       cd ..
     done
