@@ -8,7 +8,7 @@ The data set was scraped from the website of the [ORACC](http://oracc.museum.upe
 
 The scraper was written in Python 3.5 and is uploaded [here](https://gist.github.com/wincentbalin/c650d10e63754eca2a9bb8186ba7f35b). For each scraped document, it opens the popup with cuneiform text, extracts its contents, cleans them up and saves them into text files. Then all the saved text files were simply concatenated to a single file. This file is the Tesseract training [text corpus](https://github.com/tesseract-ocr/langdata_lstm/blob/main/akk/akk.training_text).
 
-Text corpus was the processed with the `create_dictdata` tool from the [`pytesstrain`](https://pypi.org/project/pytesstrain/) package, which created additional files needed for training a Tesseract model. These training files were added both to the LSTM-based language data repository ([here](https://github.com/tesseract-ocr/langdata_lstm/tree/main/akk)) and to the legacy language data repository ([here](https://github.com/tesseract-ocr/langdata/tree/main/akk)).
+Text corpus was then processed with the `create_dictdata` tool from the [`pytesstrain`](https://pypi.org/project/pytesstrain/) package, which created additional files needed for training a Tesseract model. These training files were added both to the LSTM-based language data repository ([here](https://github.com/tesseract-ocr/langdata_lstm/tree/main/akk)) and to the legacy language data repository ([here](https://github.com/tesseract-ocr/langdata/tree/main/akk)).
 
 ## Training
 
